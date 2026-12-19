@@ -13,7 +13,7 @@ plugins {
 
 rootProject.name = "textile"
 
-for (module in listOf("ansi", "discord", "minecraft")) {
+for (module in listOf("ansi", "compose", "discord", "minecraft")) {
     // Kotlin names the artifact of every target after the project.
     include(":textile-$module")
     project(":textile-$module").projectDir = file(module)

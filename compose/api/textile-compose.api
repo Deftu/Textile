@@ -1,0 +1,156 @@
+public final class dev/deftu/textile/compose/ComposeText {
+	public static final field $stable I
+	public static final field INSTANCE Ldev/deftu/textile/compose/ComposeText;
+	public final fun invoke (Ldev/deftu/textile/TextStyle;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/MutableText;
+	public final fun invoke (Ldev/deftu/textile/TextStyleBuilder;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/MutableText;
+	public static synthetic fun invoke$default (Ldev/deftu/textile/compose/ComposeText;Ldev/deftu/textile/TextStyle;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ldev/deftu/textile/MutableText;
+}
+
+public final class dev/deftu/textile/compose/ComposeTextBuilder : dev/deftu/textile/AbstractTextBuilder {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;)V
+	public synthetic fun <init> (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun background-8_81llA (J)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun baselineShift-4Dl_Bck (F)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun bold (Ljava/lang/String;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun bold (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun bold (Z)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public static synthetic fun bold$default (Ldev/deftu/textile/compose/ComposeTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun color-8_81llA (J)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public synthetic fun create (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun fontFamily (Landroidx/compose/ui/text/font/FontFamily;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun fontSize--R2X_6o (J)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun fontStyle-nzbMABs (I)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun fontWeight (Landroidx/compose/ui/text/font/FontWeight;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun italic (Ljava/lang/String;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun italic (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun italic (Z)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public static synthetic fun italic$default (Ldev/deftu/textile/compose/ComposeTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun letterSpacing--R2X_6o (J)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun link (Landroidx/compose/ui/text/LinkAnnotation;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun link (Ljava/lang/String;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun link (Ljava/lang/String;Landroidx/compose/ui/text/LinkAnnotation;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun link (Ljava/lang/String;Ljava/lang/String;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public synthetic fun self ()Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun shadow (Landroidx/compose/ui/graphics/Shadow;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun spanStyle (Landroidx/compose/ui/text/SpanStyle;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun strikethrough (Ljava/lang/String;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun strikethrough (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun strikethrough (Z)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public static synthetic fun strikethrough$default (Ldev/deftu/textile/compose/ComposeTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun underlined (Ljava/lang/String;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun underlined (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public final fun underlined (Z)Ldev/deftu/textile/compose/ComposeTextBuilder;
+	public static synthetic fun underlined$default (Ldev/deftu/textile/compose/ComposeTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/compose/ComposeTextBuilder;
+}
+
+public final class dev/deftu/textile/compose/ComposeTextStyle : dev/deftu/textile/TextStyleBuilder {
+	public static final field $stable I
+	public static final field Companion Ldev/deftu/textile/compose/ComposeTextStyle$Companion;
+	public synthetic fun <init> (Landroidx/compose/ui/graphics/Color;Landroidx/compose/ui/graphics/Color;Landroidx/compose/ui/unit/TextUnit;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontFamily;Landroidx/compose/ui/unit/TextUnit;Landroidx/compose/ui/text/style/BaselineShift;Landroidx/compose/ui/graphics/Shadow;Ljava/lang/Boolean;Ljava/lang/Boolean;Landroidx/compose/ui/text/LinkAnnotation;Landroidx/compose/ui/text/SpanStyle;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Landroidx/compose/ui/graphics/Color;Landroidx/compose/ui/graphics/Color;Landroidx/compose/ui/unit/TextUnit;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontFamily;Landroidx/compose/ui/unit/TextUnit;Landroidx/compose/ui/text/style/BaselineShift;Landroidx/compose/ui/graphics/Shadow;Ljava/lang/Boolean;Ljava/lang/Boolean;Landroidx/compose/ui/text/LinkAnnotation;Landroidx/compose/ui/text/SpanStyle;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun background-Y2TPw74 (Landroidx/compose/ui/graphics/Color;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public final fun baselineShift-_isdbwI (Landroidx/compose/ui/text/style/BaselineShift;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public final fun bold (Ljava/lang/Boolean;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public static synthetic fun bold$default (Ldev/deftu/textile/compose/ComposeTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public fun build ()Ldev/deftu/textile/TextStyle;
+	public final fun color-Y2TPw74 (Landroidx/compose/ui/graphics/Color;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public final fun component1-QN2ZGVo ()Landroidx/compose/ui/graphics/Color;
+	public final fun component10 ()Ljava/lang/Boolean;
+	public final fun component11 ()Ljava/lang/Boolean;
+	public final fun component12 ()Landroidx/compose/ui/text/LinkAnnotation;
+	public final fun component13 ()Landroidx/compose/ui/text/SpanStyle;
+	public final fun component2-QN2ZGVo ()Landroidx/compose/ui/graphics/Color;
+	public final fun component3-U3a4LBI ()Landroidx/compose/ui/unit/TextUnit;
+	public final fun component4 ()Landroidx/compose/ui/text/font/FontWeight;
+	public final fun component5-4Lr2A7w ()Landroidx/compose/ui/text/font/FontStyle;
+	public final fun component6 ()Landroidx/compose/ui/text/font/FontFamily;
+	public final fun component7-U3a4LBI ()Landroidx/compose/ui/unit/TextUnit;
+	public final fun component8-5SSeXJ0 ()Landroidx/compose/ui/text/style/BaselineShift;
+	public final fun component9 ()Landroidx/compose/ui/graphics/Shadow;
+	public final fun copy-5nqLnMc (Landroidx/compose/ui/graphics/Color;Landroidx/compose/ui/graphics/Color;Landroidx/compose/ui/unit/TextUnit;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontFamily;Landroidx/compose/ui/unit/TextUnit;Landroidx/compose/ui/text/style/BaselineShift;Landroidx/compose/ui/graphics/Shadow;Ljava/lang/Boolean;Ljava/lang/Boolean;Landroidx/compose/ui/text/LinkAnnotation;Landroidx/compose/ui/text/SpanStyle;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public static synthetic fun copy-5nqLnMc$default (Ldev/deftu/textile/compose/ComposeTextStyle;Landroidx/compose/ui/graphics/Color;Landroidx/compose/ui/graphics/Color;Landroidx/compose/ui/unit/TextUnit;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontFamily;Landroidx/compose/ui/unit/TextUnit;Landroidx/compose/ui/text/style/BaselineShift;Landroidx/compose/ui/graphics/Shadow;Ljava/lang/Boolean;Ljava/lang/Boolean;Landroidx/compose/ui/text/LinkAnnotation;Landroidx/compose/ui/text/SpanStyle;ILjava/lang/Object;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun fontFamily (Landroidx/compose/ui/text/font/FontFamily;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public final fun fontSize-qXeDRgA (Landroidx/compose/ui/unit/TextUnit;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public final fun fontStyle-mLjRB2g (Landroidx/compose/ui/text/font/FontStyle;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public final fun fontWeight (Landroidx/compose/ui/text/font/FontWeight;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public final fun getBackground-QN2ZGVo ()Landroidx/compose/ui/graphics/Color;
+	public final fun getBaselineShift-5SSeXJ0 ()Landroidx/compose/ui/text/style/BaselineShift;
+	public final fun getColor-QN2ZGVo ()Landroidx/compose/ui/graphics/Color;
+	public final fun getFontFamily ()Landroidx/compose/ui/text/font/FontFamily;
+	public final fun getFontSize-U3a4LBI ()Landroidx/compose/ui/unit/TextUnit;
+	public final fun getFontStyle-4Lr2A7w ()Landroidx/compose/ui/text/font/FontStyle;
+	public final fun getFontWeight ()Landroidx/compose/ui/text/font/FontWeight;
+	public final fun getLetterSpacing-U3a4LBI ()Landroidx/compose/ui/unit/TextUnit;
+	public final fun getLink ()Landroidx/compose/ui/text/LinkAnnotation;
+	public final fun getShadow ()Landroidx/compose/ui/graphics/Shadow;
+	public final fun getSpanStyle ()Landroidx/compose/ui/text/SpanStyle;
+	public fun hashCode ()I
+	public final fun isStrikethrough ()Ljava/lang/Boolean;
+	public final fun isUnderlined ()Ljava/lang/Boolean;
+	public final fun italic (Ljava/lang/Boolean;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public static synthetic fun italic$default (Ldev/deftu/textile/compose/ComposeTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public final fun letterSpacing-qXeDRgA (Landroidx/compose/ui/unit/TextUnit;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public final fun link (Landroidx/compose/ui/text/LinkAnnotation;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public final fun link (Ljava/lang/String;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public final fun shadow (Landroidx/compose/ui/graphics/Shadow;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public final fun spanStyle (Landroidx/compose/ui/text/SpanStyle;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public final fun strikethrough (Ljava/lang/Boolean;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public static synthetic fun strikethrough$default (Ldev/deftu/textile/compose/ComposeTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public final fun toSpanStyle ()Landroidx/compose/ui/text/SpanStyle;
+	public fun toString ()Ljava/lang/String;
+	public final fun underlined (Ljava/lang/Boolean;)Ldev/deftu/textile/compose/ComposeTextStyle;
+	public static synthetic fun underlined$default (Ldev/deftu/textile/compose/ComposeTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/compose/ComposeTextStyle;
+}
+
+public final class dev/deftu/textile/compose/ComposeTextStyle$Companion {
+	public final fun from (Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/compose/ComposeTextStyle;
+}
+
+public final class dev/deftu/textile/compose/ComposeTextStyleProperties {
+	public static final field $stable I
+	public static final field INSTANCE Ldev/deftu/textile/compose/ComposeTextStyleProperties;
+	public static final field NAMESPACE Ljava/lang/String;
+	public final fun background-8_81llA (J)Ldev/deftu/textile/TextStyle$Property;
+	public final fun baselineShift-4Dl_Bck (F)Ldev/deftu/textile/TextStyle$Property;
+	public final fun bold (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun bold$default (Ldev/deftu/textile/compose/ComposeTextStyleProperties;ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+	public final fun color-8_81llA (J)Ldev/deftu/textile/TextStyle$Property;
+	public final fun fontFamily (Landroidx/compose/ui/text/font/FontFamily;)Ldev/deftu/textile/TextStyle$Property;
+	public final fun fontSize--R2X_6o (J)Ldev/deftu/textile/TextStyle$Property;
+	public final fun fontStyle-nzbMABs (I)Ldev/deftu/textile/TextStyle$Property;
+	public final fun fontWeight (Landroidx/compose/ui/text/font/FontWeight;)Ldev/deftu/textile/TextStyle$Property;
+	public final fun getBACKGROUND_KEY ()Ldev/deftu/textile/TextStyle$PropertyKey;
+	public final fun getBASELINE_SHIFT_KEY ()Ldev/deftu/textile/TextStyle$PropertyKey;
+	public final fun getCOLOR_KEY ()Ldev/deftu/textile/TextStyle$PropertyKey;
+	public final fun getFONT_FAMILY_KEY ()Ldev/deftu/textile/TextStyle$PropertyKey;
+	public final fun getFONT_SIZE_KEY ()Ldev/deftu/textile/TextStyle$PropertyKey;
+	public final fun getFONT_STYLE_KEY ()Ldev/deftu/textile/TextStyle$PropertyKey;
+	public final fun getFONT_WEIGHT_KEY ()Ldev/deftu/textile/TextStyle$PropertyKey;
+	public final fun getLETTER_SPACING_KEY ()Ldev/deftu/textile/TextStyle$PropertyKey;
+	public final fun getLINK_KEY ()Ldev/deftu/textile/TextStyle$PropertyKey;
+	public final fun getSHADOW_KEY ()Ldev/deftu/textile/TextStyle$PropertyKey;
+	public final fun getSPAN_STYLE_KEY ()Ldev/deftu/textile/TextStyle$PropertyKey;
+	public final fun getSTRIKETHROUGH_KEY ()Ldev/deftu/textile/TextStyle$PropertyKey;
+	public final fun getUNDERLINED_KEY ()Ldev/deftu/textile/TextStyle$PropertyKey;
+	public final fun italic (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun italic$default (Ldev/deftu/textile/compose/ComposeTextStyleProperties;ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+	public final fun letterSpacing--R2X_6o (J)Ldev/deftu/textile/TextStyle$Property;
+	public final fun link (Landroidx/compose/ui/text/LinkAnnotation;)Ldev/deftu/textile/TextStyle$Property;
+	public final fun link (Ljava/lang/String;)Ldev/deftu/textile/TextStyle$Property;
+	public final fun shadow (Landroidx/compose/ui/graphics/Shadow;)Ldev/deftu/textile/TextStyle$Property;
+	public final fun spanStyle (Landroidx/compose/ui/text/SpanStyle;)Ldev/deftu/textile/TextStyle$Property;
+	public final fun strikethrough (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun strikethrough$default (Ldev/deftu/textile/compose/ComposeTextStyleProperties;ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+	public final fun underlined (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun underlined$default (Ldev/deftu/textile/compose/ComposeTextStyleProperties;ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+}
+
+public final class dev/deftu/textile/compose/ConversionsKt {
+	public static final fun rememberAnnotatedString (Ldev/deftu/textile/Text;Ldev/deftu/textile/StyleMapping;Landroidx/compose/runtime/Composer;II)Landroidx/compose/ui/text/AnnotatedString;
+	public static final fun rememberAnnotatedString (Ldev/deftu/textile/Text;Ldev/deftu/textile/StyleMapping;[Ljava/lang/Object;Landroidx/compose/runtime/Composer;I)Landroidx/compose/ui/text/AnnotatedString;
+	public static final fun toAnnotatedString (Ldev/deftu/textile/Text;)Landroidx/compose/ui/text/AnnotatedString;
+}
+
