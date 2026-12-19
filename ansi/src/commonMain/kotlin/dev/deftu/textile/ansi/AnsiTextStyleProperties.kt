@@ -2,56 +2,88 @@ package dev.deftu.textile.ansi
 
 import dev.deftu.textile.TextStyle
 import kotlin.jvm.JvmField
+import kotlin.jvm.JvmOverloads
+import kotlin.jvm.JvmStatic
 
 public object AnsiTextStyleProperties {
-    @JvmField public val FG_COLOR_KEY: TextStyle.PropertyKey<Int> = TextStyle.PropertyKey(name = "ansi:fg_color", sortIndex = 10)
-    @JvmField public val BG_COLOR_KEY: TextStyle.PropertyKey<Int> = TextStyle.PropertyKey(name = "ansi:bg_color", sortIndex = 20)
-    @JvmField public val BOLD_KEY: TextStyle.PropertyKey<Boolean> = TextStyle.PropertyKey(name = "ansi:bold", sortIndex = 30)
-    @JvmField public val ITALIC_KEY: TextStyle.PropertyKey<Boolean> = TextStyle.PropertyKey(name = "ansi:italic", sortIndex = 40)
-    @JvmField public val UNDERLINE_KEY: TextStyle.PropertyKey<Boolean> = TextStyle.PropertyKey(name = "ansi:underline", sortIndex = 50)
-    @JvmField public val STRIKETHROUGH_KEY: TextStyle.PropertyKey<Boolean> = TextStyle.PropertyKey(name = "ansi:strikethrough", sortIndex = 60)
-    @JvmField public val RESET_KEY: TextStyle.PropertyKey<Boolean> = TextStyle.PropertyKey(name = "ansi:reset", sortIndex = 999)
+    public const val NAMESPACE: String = "ansi"
 
+    @JvmField public val BOLD_KEY: TextStyle.PropertyKey<Boolean> = key("bold")
+    @JvmField public val DIM_KEY: TextStyle.PropertyKey<Boolean> = key("dim")
+    @JvmField public val ITALIC_KEY: TextStyle.PropertyKey<Boolean> = key("italic")
+    @JvmField public val UNDERLINED_KEY: TextStyle.PropertyKey<Boolean> = key("underlined")
+    @JvmField public val BLINKING_KEY: TextStyle.PropertyKey<Boolean> = key("blinking")
+    @JvmField public val INVERSE_KEY: TextStyle.PropertyKey<Boolean> = key("inverse")
+    @JvmField public val HIDDEN_KEY: TextStyle.PropertyKey<Boolean> = key("hidden")
+    @JvmField public val STRIKETHROUGH_KEY: TextStyle.PropertyKey<Boolean> = key("strikethrough")
+    @JvmField public val FOREGROUND_KEY: TextStyle.PropertyKey<Int> = key("foreground")
+    @JvmField public val BACKGROUND_KEY: TextStyle.PropertyKey<Int> = key("background")
+    @JvmField public val HYPERLINK_KEY: TextStyle.PropertyKey<String> = key("hyperlink")
+
+    @JvmStatic
+    @JvmOverloads
     public fun bold(enabled: Boolean = true): TextStyle.Property<Boolean> {
-        return TextStyle.Property(
-            key = BOLD_KEY,
-            value = enabled,
-            left = if (enabled) "${AnsiText.ESC}[1m" else null,
-        )
+        return TextStyle.Property(BOLD_KEY, enabled)
     }
 
+    @JvmStatic
+    @JvmOverloads
+    public fun dim(enabled: Boolean = true): TextStyle.Property<Boolean> {
+        return TextStyle.Property(DIM_KEY, enabled)
+    }
+
+    @JvmStatic
+    @JvmOverloads
     public fun italic(enabled: Boolean = true): TextStyle.Property<Boolean> {
-        return TextStyle.Property(
-            key = ITALIC_KEY,
-            value = enabled,
-            left = if (enabled) "${AnsiText.ESC}[3m" else null,
-        )
+        return TextStyle.Property(ITALIC_KEY, enabled)
     }
 
-    public fun underline(enabled: Boolean = true): TextStyle.Property<Boolean> {
-        return TextStyle.Property(
-            key = UNDERLINE_KEY,
-            value = enabled,
-            left = if (enabled) "${AnsiText.ESC}[4m" else null,
-        )
+    @JvmStatic
+    @JvmOverloads
+    public fun underlined(enabled: Boolean = true): TextStyle.Property<Boolean> {
+        return TextStyle.Property(UNDERLINED_KEY, enabled)
     }
 
+    @JvmStatic
+    @JvmOverloads
+    public fun blinking(enabled: Boolean = true): TextStyle.Property<Boolean> {
+        return TextStyle.Property(BLINKING_KEY, enabled)
+    }
+
+    @JvmStatic
+    @JvmOverloads
+    public fun inverse(enabled: Boolean = true): TextStyle.Property<Boolean> {
+        return TextStyle.Property(INVERSE_KEY, enabled)
+    }
+
+    @JvmStatic
+    @JvmOverloads
+    public fun hidden(enabled: Boolean = true): TextStyle.Property<Boolean> {
+        return TextStyle.Property(HIDDEN_KEY, enabled)
+    }
+
+    @JvmStatic
+    @JvmOverloads
     public fun strikethrough(enabled: Boolean = true): TextStyle.Property<Boolean> {
-        return TextStyle.Property(
-            key = STRIKETHROUGH_KEY,
-            value = enabled,
-            left = if (enabled) "${AnsiText.ESC}[9m" else null,
-        )
+        return TextStyle.Property(STRIKETHROUGH_KEY, enabled)
     }
 
-    /**
-     * For plain "reset all styles".
-     */
-    public fun reset(): TextStyle.Property<Boolean> {
-        return TextStyle.Property(
-            key = RESET_KEY,
-            value = true,
-            right = "${AnsiText.ESC}[0m",
-        )
+    @JvmStatic
+    public fun foreground(foreground: Int): TextStyle.Property<Int> {
+        return TextStyle.Property(FOREGROUND_KEY, foreground)
+    }
+
+    @JvmStatic
+    public fun background(background: Int): TextStyle.Property<Int> {
+        return TextStyle.Property(BACKGROUND_KEY, background)
+    }
+
+    @JvmStatic
+    public fun hyperlink(hyperlink: String): TextStyle.Property<String> {
+        return TextStyle.Property(HYPERLINK_KEY, hyperlink)
+    }
+
+    private fun <T> key(name: String): TextStyle.PropertyKey<T> {
+        return TextStyle.PropertyKey(NAMESPACE, name)
     }
 }
