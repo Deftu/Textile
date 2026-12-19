@@ -30,6 +30,10 @@ dependencies {
             capabilities { requireCapability("dev.deftu:$module-jvm") }
         }
     }
+
+    // Optional at runtime. The bridge may only use what 4.17 and 5.x share.
+    compileOnly("net.kyori:adventure-api:4.25.0")
+    compileOnly("net.kyori:adventure-text-serializer-gson:4.25.0")
 }
 
 // ModDevGradle publishes the Forge jar through these, and leaves the dependencies out.
