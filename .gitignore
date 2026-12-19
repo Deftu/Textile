@@ -32,3 +32,6 @@ kotlin-js-store
 **/logs
 .DS_Store
 Thumbs.db
+
+# stonecutter
+/minecraft-platform/versions/

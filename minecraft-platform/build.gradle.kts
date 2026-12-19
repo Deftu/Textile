@@ -1,0 +1,47 @@
+import org.jetbrains.kotlin.gradle.plugin.KotlinPlatformType
+
+plugins {
+    id("org.polyfrost.mod")
+    kotlin("jvm")
+}
+
+polyfrost {
+    fabricApi = false
+    tests { mixinTest = false }
+
+    publishing {
+        maven = true
+        mavenDependencies = true
+        mavenArtifactId = "textile-minecraft-platform-{mc}-{loaderId}"
+        mavenRepositories("releases", "snapshots")
+    }
+}
+
+kotlin.explicitApi()
+
+dependencies {
+    val bundle = if (configurations.findByName("jarJar") != null) "jarJar" else "include"
+    for (module in listOf("textile", "textile-minecraft")) {
+        val library = "dev.deftu:$module:${polyfrost.prop("mod.version")}"
+        api(library)
+        bundle(library) {
+            isTransitive = false
+            attributes { attribute(KotlinPlatformType.attribute, KotlinPlatformType.jvm) }
+            capabilities { requireCapability("dev.deftu:$module-jvm") }
+        }
+    }
+}
+
+// ModDevGradle publishes the Forge jar through these, and leaves the dependencies out.
+configurations.matching { it.name == "reobfApiElements" || it.name == "reobfRuntimeElements" }.configureEach {
+    extendsFrom(configurations.api.get())
+}
+
+// Without Mixins nothing writes the refmap mappings that the Forge reobfuscation reads.
+tasks.matching { it.name == "reobfJar" }.configureEach {
+    val mappings = layout.buildDirectory.file("mixin/textile.refmap.json.mappings.tsrg").get().asFile
+    doFirst {
+        mappings.parentFile.mkdirs()
+        mappings.writeText("tsrg2 left right\n")
+    }
+}

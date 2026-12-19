@@ -1,0 +1,35 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "version": "${mod_version}",
+    "name": "${mod_name}",
+    "description": "${mod_description}",
+    "icon": "assets/textile/logo.png",
+    "authors": [
+        "Deftu"
+    ],
+    "contact": {
+        "issues": "https://github.com/Deftu/Textile/issues",
+        "sources": "https://github.com/Deftu/Textile"
+    },
+    "license": "AGPL-3.0-or-later",
+    "environment": "*",
+    "entrypoints": {
+        "preLaunch": [
+            "dev.deftu.textile.minecraft.platform.TextileEntrypoint"
+        ]
+    },
+    "depends": {
+        "minecraft": "${minecraft_version_range}",
+        "fabricloader": ">=${loader_version}",
+        "java": ">=${java_version}",
+        "fabric-language-kotlin": "*"
+    },
+    "custom": {
+        "modmenu": {
+            "badges": [
+                "library"
+            ]
+        }
+    }
+}
