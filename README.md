@@ -176,5 +176,7 @@ val component = MCText.convert(message) // Textile -> Vanilla Component
 
 ---
 
-**This project is licensed under [LGPL-3.0][lgpl]**\
+**This project is licensed under [AGPL-3.0-or-later][agpl]**\
 **&copy; 2025 Deftu**
+
+[agpl]: LICENSE.md
