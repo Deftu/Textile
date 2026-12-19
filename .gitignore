@@ -29,5 +29,6 @@ kotlin-js-store
 
 # other
 **/run
+**/logs
 .DS_Store
 Thumbs.db
