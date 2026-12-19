@@ -1,30 +1,66 @@
 package dev.deftu.textile
 
+/**
+ * [equals] and [hashCode] may not throw, so they are the only recursive operations without a depth
+ * limit. Call [deepCopy] on untrusted text before comparing it or using it as a key.
+ */
 public class MutableText(
     content: TextContent,
     siblings: List<Text>,
     style: TextStyle,
 ) : Text {
-    override var content: TextContent = content
-        private set
+    private val mutableSiblings: MutableList<Text> = siblings.toMutableList()
 
-    override var siblings: List<Text> = siblings
+    override var content: TextContent = content
         private set
 
     override var style: TextStyle = style
         private set
 
+    override val siblings: List<Text>
+        get() = mutableSiblings
+
+    public fun setContent(content: TextContent): MutableText {
+        this.content = content
+        return this
+    }
+
     public fun append(text: Text): MutableText {
-        this.siblings += text
+        mutableSiblings.add(text)
         return this
     }
 
     public fun append(content: String?): MutableText {
-        return append(if (content.isNullOrEmpty()) Text.empty() else Text.literal(content))
+        if (content.isNullOrEmpty()) {
+            return this
+        }
+
+        return append(Text.literal(content))
     }
 
+    public fun appendAll(texts: Iterable<Text>): MutableText {
+        mutableSiblings.addAll(texts)
+        return this
+    }
+
+    public fun insert(index: Int, text: Text): MutableText {
+        mutableSiblings.add(index, text)
+        return this
+    }
+
+    public fun removeSibling(index: Int): MutableText {
+        mutableSiblings.removeAt(index)
+        return this
+    }
+
+    public fun clearSiblings(): MutableText {
+        mutableSiblings.clear()
+        return this
+    }
+
+    /** Adds the properties this node does not have yet. */
     public fun fillStyle(style: TextStyle): MutableText {
-        this.style = this.style.inherited(style)
+        this.style = this.style.inheritFrom(style)
         return this
     }
 
@@ -41,11 +77,39 @@ public class MutableText(
         return setStyle(builder.build())
     }
 
+    /** Adds [style] and overrides the properties it shares with this node. */
+    public fun addStyle(style: TextStyle): MutableText {
+        this.style = style.inheritFrom(this.style)
+        return this
+    }
+
+    public fun addStyle(builder: TextStyleBuilder): MutableText {
+        return addStyle(builder.build())
+    }
+
+    override fun equals(other: Any?): Boolean {
+        if (this === other) {
+            return true
+        }
+
+        return other is Text &&
+            content == other.content &&
+            style == other.style &&
+            siblings == other.siblings
+    }
+
+    override fun hashCode(): Int {
+        var result = content.hashCode()
+        result = 31 * result + style.hashCode()
+        result = 31 * result + siblings.hashCode()
+        return result
+    }
+
     override fun toString(): String {
         return buildString {
             append(content.toString())
 
-            val isStyled = style != TextStyle.EMPTY
+            val isStyled = style.isNotEmpty()
             val hasSiblings = siblings.isNotEmpty()
             if (isStyled || hasSiblings) {
                 append(" { ")

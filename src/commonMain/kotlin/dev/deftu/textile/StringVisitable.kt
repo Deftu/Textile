@@ -6,42 +6,40 @@ public interface StringVisitable {
     public companion object {
         @JvmStatic
         public fun plain(text: String): StringVisitable {
-            return object : StringVisitable {
-                override fun <T> visit(visitor: StringVisitor.Plain<T>): T? {
-                    return visitor.visit(text)
-                }
-
-                override fun <T> visit(visitor: StringVisitor.Styled<T>, style: TextStyle): T? {
-                    return visitor.visit(text, style)
-                }
-
-                override fun toString(): String {
-                    return "StringVisitable.Plain($text)"
-                }
-            }
+            return Plain(text)
         }
     }
 
     public data object Empty : StringVisitable {
-        override fun <T> visit(visitor: StringVisitor.Plain<T>): T? {
-            return null
+        override fun visit(visitor: StringVisitor.Plain) {
         }
 
-        override fun <T> visit(visitor: StringVisitor.Styled<T>, style: TextStyle): T? {
-            return null
+        override fun visit(visitor: StringVisitor.Styled, style: TextStyle) {
+        }
+    }
+
+    public data class Plain(public val text: String) : StringVisitable {
+        override fun visit(visitor: StringVisitor.Plain) {
+            visitor.visit(text)
+        }
+
+        override fun visit(visitor: StringVisitor.Styled, style: TextStyle) {
+            visitor.visit(text, style)
+        }
+
+        override fun toString(): String {
+            return "Plain(\"$text\")"
         }
     }
 
     public val string: String
         get() {
             return buildString {
-                visit { text ->
-                    append(text)
-                    null
-                }
+                visit(StringVisitor.Plain { part -> append(part) })
             }
         }
 
-    public fun <T> visit(visitor: StringVisitor.Plain<T>): T?
-    public fun <T> visit(visitor: StringVisitor.Styled<T>, style: TextStyle): T?
+    public fun visit(visitor: StringVisitor.Plain)
+
+    public fun visit(visitor: StringVisitor.Styled, style: TextStyle)
 }

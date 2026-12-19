@@ -1,0 +1,451 @@
+public abstract class dev/deftu/textile/AbstractTextBuilder {
+	public fun <init> (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;)V
+	public final fun append (Ldev/deftu/textile/Text;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun append (Ldev/deftu/textile/TextStyle;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun append (Ldev/deftu/textile/TextStyleBuilder;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun append (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun build ()Ldev/deftu/textile/MutableText;
+	protected abstract fun create (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun invoke (Ljava/lang/String;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun invoke (Ljava/lang/String;Ldev/deftu/textile/TextStyleBuilder;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun literal (Ljava/lang/String;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun literal (Ljava/lang/String;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun literal (Ljava/lang/String;Ldev/deftu/textile/TextStyleBuilder;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun literal (Ljava/lang/String;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun of (Ldev/deftu/textile/TextContent;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun of (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun of (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyleBuilder;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun of (Ldev/deftu/textile/TextContent;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/AbstractTextBuilder;
+	protected abstract fun self ()Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun style (Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun style (Ldev/deftu/textile/TextStyleBuilder;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun unaryPlus (Ldev/deftu/textile/Text;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun unaryPlus (Ljava/lang/String;)Ldev/deftu/textile/AbstractTextBuilder;
+}
+
+public final class dev/deftu/textile/MutableText : dev/deftu/textile/Text {
+	public fun <init> (Ldev/deftu/textile/TextContent;Ljava/util/List;Ldev/deftu/textile/TextStyle;)V
+	public final fun addStyle (Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/MutableText;
+	public final fun addStyle (Ldev/deftu/textile/TextStyleBuilder;)Ldev/deftu/textile/MutableText;
+	public final fun append (Ldev/deftu/textile/Text;)Ldev/deftu/textile/MutableText;
+	public final fun append (Ljava/lang/String;)Ldev/deftu/textile/MutableText;
+	public final fun appendAll (Ljava/lang/Iterable;)Ldev/deftu/textile/MutableText;
+	public final fun clearSiblings ()Ldev/deftu/textile/MutableText;
+	public fun copyNode ()Ldev/deftu/textile/MutableText;
+	public fun deepCopy ()Ldev/deftu/textile/MutableText;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun fillStyle (Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/MutableText;
+	public final fun fillStyle (Ldev/deftu/textile/TextStyleBuilder;)Ldev/deftu/textile/MutableText;
+	public fun findNode (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/Text;
+	public fun forEachNode (Lkotlin/jvm/functions/Function1;)V
+	public fun forEachRun (Lkotlin/jvm/functions/Function1;)V
+	public fun getContent ()Ldev/deftu/textile/TextContent;
+	public fun getSiblings ()Ljava/util/List;
+	public fun getString ()Ljava/lang/String;
+	public fun getStyle ()Ldev/deftu/textile/TextStyle;
+	public fun hashCode ()I
+	public final fun insert (ILdev/deftu/textile/Text;)Ldev/deftu/textile/MutableText;
+	public fun isEmpty ()Z
+	public fun isNotEmpty ()Z
+	public fun mapStyles (Ldev/deftu/textile/StyleMapping;)Ldev/deftu/textile/Text;
+	public fun mapStyles (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/Text;
+	public final fun removeSibling (I)Ldev/deftu/textile/MutableText;
+	public fun render (Ldev/deftu/textile/render/TextRenderer;)Ljava/lang/String;
+	public fun replace (Ljava/lang/String;Ldev/deftu/textile/Text;)Ldev/deftu/textile/Text;
+	public fun replace (Lkotlin/text/Regex;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/Text;
+	public fun runs ()Ljava/util/List;
+	public final fun setContent (Ldev/deftu/textile/TextContent;)Ldev/deftu/textile/MutableText;
+	public final fun setStyle (Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/MutableText;
+	public final fun setStyle (Ldev/deftu/textile/TextStyleBuilder;)Ldev/deftu/textile/MutableText;
+	public fun subText (I)Ldev/deftu/textile/MutableText;
+	public fun subText (II)Ldev/deftu/textile/MutableText;
+	public fun toString ()Ljava/lang/String;
+	public fun truncate (I)Ldev/deftu/textile/MutableText;
+	public fun truncate (ILjava/lang/String;)Ldev/deftu/textile/MutableText;
+	public fun visit (Ldev/deftu/textile/StringVisitor$Plain;)V
+	public fun visit (Ldev/deftu/textile/StringVisitor$Styled;Ldev/deftu/textile/TextStyle;)V
+	public fun withStyle (Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/MutableText;
+	public fun withStyle (Ldev/deftu/textile/TextStyleBuilder;)Ldev/deftu/textile/MutableText;
+	public fun withoutStyle ()Ldev/deftu/textile/MutableText;
+}
+
+public abstract interface class dev/deftu/textile/StringVisitable {
+	public static final field Companion Ldev/deftu/textile/StringVisitable$Companion;
+	public fun getString ()Ljava/lang/String;
+	public static fun plain (Ljava/lang/String;)Ldev/deftu/textile/StringVisitable;
+	public abstract fun visit (Ldev/deftu/textile/StringVisitor$Plain;)V
+	public abstract fun visit (Ldev/deftu/textile/StringVisitor$Styled;Ldev/deftu/textile/TextStyle;)V
+}
+
+public final class dev/deftu/textile/StringVisitable$Companion {
+	public final fun plain (Ljava/lang/String;)Ldev/deftu/textile/StringVisitable;
+}
+
+public final class dev/deftu/textile/StringVisitable$DefaultImpls {
+	public static fun getString (Ldev/deftu/textile/StringVisitable;)Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/StringVisitable$Empty : dev/deftu/textile/StringVisitable {
+	public static final field INSTANCE Ldev/deftu/textile/StringVisitable$Empty;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getString ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+	public fun visit (Ldev/deftu/textile/StringVisitor$Plain;)V
+	public fun visit (Ldev/deftu/textile/StringVisitor$Styled;Ldev/deftu/textile/TextStyle;)V
+}
+
+public final class dev/deftu/textile/StringVisitable$Plain : dev/deftu/textile/StringVisitable {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/deftu/textile/StringVisitable$Plain;
+	public static synthetic fun copy$default (Ldev/deftu/textile/StringVisitable$Plain;Ljava/lang/String;ILjava/lang/Object;)Ldev/deftu/textile/StringVisitable$Plain;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getString ()Ljava/lang/String;
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+	public fun visit (Ldev/deftu/textile/StringVisitor$Plain;)V
+	public fun visit (Ldev/deftu/textile/StringVisitor$Styled;Ldev/deftu/textile/TextStyle;)V
+}
+
+public abstract interface class dev/deftu/textile/StringVisitor {
+}
+
+public abstract interface class dev/deftu/textile/StringVisitor$Plain : dev/deftu/textile/StringVisitor {
+	public abstract fun visit (Ljava/lang/String;)V
+}
+
+public abstract interface class dev/deftu/textile/StringVisitor$Styled : dev/deftu/textile/StringVisitor {
+	public abstract fun visit (Ljava/lang/String;Ldev/deftu/textile/TextStyle;)V
+}
+
+public final class dev/deftu/textile/StyleMapping {
+	public static final field Companion Ldev/deftu/textile/StyleMapping$Companion;
+	public synthetic fun <init> (Ljava/util/List;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun apply (Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/TextStyle;
+}
+
+public final class dev/deftu/textile/StyleMapping$Builder {
+	public fun <init> ()V
+	public final fun build ()Ldev/deftu/textile/StyleMapping;
+	public final fun map (Ldev/deftu/textile/TextStyle$PropertyKey;Ldev/deftu/textile/TextStyle$PropertyKey;)Ldev/deftu/textile/StyleMapping$Builder;
+	public final fun map (Ldev/deftu/textile/TextStyle$PropertyKey;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/StyleMapping$Builder;
+}
+
+public final class dev/deftu/textile/StyleMapping$Companion {
+	public final fun invoke (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/StyleMapping;
+}
+
+public abstract interface class dev/deftu/textile/Text : dev/deftu/textile/StringVisitable {
+	public static final field Companion Ldev/deftu/textile/Text$Companion;
+	public static fun concat ([Ldev/deftu/textile/Text;)Ldev/deftu/textile/MutableText;
+	public fun copyNode ()Ldev/deftu/textile/MutableText;
+	public fun deepCopy ()Ldev/deftu/textile/MutableText;
+	public static fun empty ()Ldev/deftu/textile/MutableText;
+	public fun findNode (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/Text;
+	public fun forEachNode (Lkotlin/jvm/functions/Function1;)V
+	public fun forEachRun (Lkotlin/jvm/functions/Function1;)V
+	public abstract fun getContent ()Ldev/deftu/textile/TextContent;
+	public abstract fun getSiblings ()Ljava/util/List;
+	public abstract fun getStyle ()Ldev/deftu/textile/TextStyle;
+	public fun isEmpty ()Z
+	public fun isNotEmpty ()Z
+	public static fun join (Ldev/deftu/textile/Text;Ljava/lang/Iterable;)Ldev/deftu/textile/MutableText;
+	public static fun join (Ldev/deftu/textile/Text;[Ldev/deftu/textile/Text;)Ldev/deftu/textile/MutableText;
+	public static fun join (Ljava/lang/String;Ljava/lang/Iterable;)Ldev/deftu/textile/MutableText;
+	public static fun join (Ljava/lang/String;[Ldev/deftu/textile/Text;)Ldev/deftu/textile/MutableText;
+	public static fun literal (Ljava/lang/String;)Ldev/deftu/textile/MutableText;
+	public static fun literal (Ljava/lang/String;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/MutableText;
+	public static fun literal (Ljava/lang/String;Ldev/deftu/textile/TextStyleBuilder;)Ldev/deftu/textile/MutableText;
+	public fun mapStyles (Ldev/deftu/textile/StyleMapping;)Ldev/deftu/textile/Text;
+	public fun mapStyles (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/Text;
+	public static fun of (Ldev/deftu/textile/TextContent;)Ldev/deftu/textile/MutableText;
+	public static fun of (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/MutableText;
+	public static fun of (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyleBuilder;)Ldev/deftu/textile/MutableText;
+	public fun render (Ldev/deftu/textile/render/TextRenderer;)Ljava/lang/String;
+	public fun replace (Ljava/lang/String;Ldev/deftu/textile/Text;)Ldev/deftu/textile/Text;
+	public fun replace (Lkotlin/text/Regex;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/Text;
+	public fun runs ()Ljava/util/List;
+	public fun subText (I)Ldev/deftu/textile/MutableText;
+	public fun subText (II)Ldev/deftu/textile/MutableText;
+	public fun truncate (I)Ldev/deftu/textile/MutableText;
+	public fun truncate (ILjava/lang/String;)Ldev/deftu/textile/MutableText;
+	public fun visit (Ldev/deftu/textile/StringVisitor$Plain;)V
+	public fun visit (Ldev/deftu/textile/StringVisitor$Styled;Ldev/deftu/textile/TextStyle;)V
+	public fun withStyle (Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/MutableText;
+	public fun withStyle (Ldev/deftu/textile/TextStyleBuilder;)Ldev/deftu/textile/MutableText;
+	public fun withoutStyle ()Ldev/deftu/textile/MutableText;
+}
+
+public final class dev/deftu/textile/Text$Companion {
+	public final fun concat ([Ldev/deftu/textile/Text;)Ldev/deftu/textile/MutableText;
+	public final fun empty ()Ldev/deftu/textile/MutableText;
+	public final fun invoke (Ldev/deftu/textile/TextStyle;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/MutableText;
+	public final fun invoke (Ldev/deftu/textile/TextStyleBuilder;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/MutableText;
+	public static synthetic fun invoke$default (Ldev/deftu/textile/Text$Companion;Ldev/deftu/textile/TextStyle;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ldev/deftu/textile/MutableText;
+	public final fun join (Ldev/deftu/textile/Text;Ljava/lang/Iterable;)Ldev/deftu/textile/MutableText;
+	public final fun join (Ldev/deftu/textile/Text;[Ldev/deftu/textile/Text;)Ldev/deftu/textile/MutableText;
+	public final fun join (Ljava/lang/String;Ljava/lang/Iterable;)Ldev/deftu/textile/MutableText;
+	public final fun join (Ljava/lang/String;[Ldev/deftu/textile/Text;)Ldev/deftu/textile/MutableText;
+	public final fun literal (Ljava/lang/String;)Ldev/deftu/textile/MutableText;
+	public final fun literal (Ljava/lang/String;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/MutableText;
+	public final fun literal (Ljava/lang/String;Ldev/deftu/textile/TextStyleBuilder;)Ldev/deftu/textile/MutableText;
+	public final fun of (Ldev/deftu/textile/TextContent;)Ldev/deftu/textile/MutableText;
+	public final fun of (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/MutableText;
+	public final fun of (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyleBuilder;)Ldev/deftu/textile/MutableText;
+}
+
+public final class dev/deftu/textile/Text$DefaultImpls {
+	public static fun copyNode (Ldev/deftu/textile/Text;)Ldev/deftu/textile/MutableText;
+	public static fun deepCopy (Ldev/deftu/textile/Text;)Ldev/deftu/textile/MutableText;
+	public static fun findNode (Ldev/deftu/textile/Text;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/Text;
+	public static fun forEachNode (Ldev/deftu/textile/Text;Lkotlin/jvm/functions/Function1;)V
+	public static fun forEachRun (Ldev/deftu/textile/Text;Lkotlin/jvm/functions/Function1;)V
+	public static fun getString (Ldev/deftu/textile/Text;)Ljava/lang/String;
+	public static fun isEmpty (Ldev/deftu/textile/Text;)Z
+	public static fun isNotEmpty (Ldev/deftu/textile/Text;)Z
+	public static fun mapStyles (Ldev/deftu/textile/Text;Ldev/deftu/textile/StyleMapping;)Ldev/deftu/textile/Text;
+	public static fun mapStyles (Ldev/deftu/textile/Text;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/Text;
+	public static fun render (Ldev/deftu/textile/Text;Ldev/deftu/textile/render/TextRenderer;)Ljava/lang/String;
+	public static fun replace (Ldev/deftu/textile/Text;Ljava/lang/String;Ldev/deftu/textile/Text;)Ldev/deftu/textile/Text;
+	public static fun replace (Ldev/deftu/textile/Text;Lkotlin/text/Regex;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/Text;
+	public static fun runs (Ldev/deftu/textile/Text;)Ljava/util/List;
+	public static fun subText (Ldev/deftu/textile/Text;I)Ldev/deftu/textile/MutableText;
+	public static fun subText (Ldev/deftu/textile/Text;II)Ldev/deftu/textile/MutableText;
+	public static fun truncate (Ldev/deftu/textile/Text;I)Ldev/deftu/textile/MutableText;
+	public static fun truncate (Ldev/deftu/textile/Text;ILjava/lang/String;)Ldev/deftu/textile/MutableText;
+	public static fun visit (Ldev/deftu/textile/Text;Ldev/deftu/textile/StringVisitor$Plain;)V
+	public static fun visit (Ldev/deftu/textile/Text;Ldev/deftu/textile/StringVisitor$Styled;Ldev/deftu/textile/TextStyle;)V
+	public static fun withStyle (Ldev/deftu/textile/Text;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/MutableText;
+	public static fun withStyle (Ldev/deftu/textile/Text;Ldev/deftu/textile/TextStyleBuilder;)Ldev/deftu/textile/MutableText;
+	public static fun withoutStyle (Ldev/deftu/textile/Text;)Ldev/deftu/textile/MutableText;
+}
+
+public final class dev/deftu/textile/TextBuilder : dev/deftu/textile/AbstractTextBuilder {
+	public fun <init> ()V
+	public fun <init> (Ldev/deftu/textile/TextContent;)V
+	public fun <init> (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;)V
+	public synthetic fun <init> (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun create (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/AbstractTextBuilder;
+	public synthetic fun self ()Ldev/deftu/textile/AbstractTextBuilder;
+}
+
+public abstract interface annotation class dev/deftu/textile/TextBuilderDsl : java/lang/annotation/Annotation {
+}
+
+public abstract interface class dev/deftu/textile/TextContent : dev/deftu/textile/StringVisitable {
+	public static final field Companion Ldev/deftu/textile/TextContent$Companion;
+	public static final field EMPTY_TYPE Ldev/deftu/textile/TextContent$ContentType;
+	public fun getChildren ()Ljava/util/List;
+	public abstract fun getType ()Ldev/deftu/textile/TextContent$ContentType;
+	public fun isAtomic ()Z
+	public fun withChildren (Ljava/util/List;)Ldev/deftu/textile/TextContent;
+}
+
+public final class dev/deftu/textile/TextContent$Companion {
+}
+
+public final class dev/deftu/textile/TextContent$ContentType {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/deftu/textile/TextContent$ContentType;
+	public static synthetic fun copy$default (Ldev/deftu/textile/TextContent$ContentType;Ljava/lang/String;ILjava/lang/Object;)Ldev/deftu/textile/TextContent$ContentType;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/TextContent$DefaultImpls {
+	public static fun getChildren (Ldev/deftu/textile/TextContent;)Ljava/util/List;
+	public static fun getString (Ldev/deftu/textile/TextContent;)Ljava/lang/String;
+	public static fun isAtomic (Ldev/deftu/textile/TextContent;)Z
+	public static fun withChildren (Ldev/deftu/textile/TextContent;Ljava/util/List;)Ldev/deftu/textile/TextContent;
+}
+
+public final class dev/deftu/textile/TextContent$Empty : dev/deftu/textile/TextContent$Plain {
+	public static final field INSTANCE Ldev/deftu/textile/TextContent$Empty;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildren ()Ljava/util/List;
+	public fun getString ()Ljava/lang/String;
+	public fun getType ()Ldev/deftu/textile/TextContent$ContentType;
+	public fun hashCode ()I
+	public fun isAtomic ()Z
+	public fun toString ()Ljava/lang/String;
+	public fun visit (Ldev/deftu/textile/StringVisitor$Plain;)V
+	public fun visit (Ldev/deftu/textile/StringVisitor$Styled;Ldev/deftu/textile/TextStyle;)V
+	public fun withChildren (Ljava/util/List;)Ldev/deftu/textile/TextContent;
+}
+
+public final class dev/deftu/textile/TextContent$Literal : dev/deftu/textile/TextContent$Plain {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/deftu/textile/TextContent$Literal;
+	public static synthetic fun copy$default (Ldev/deftu/textile/TextContent$Literal;Ljava/lang/String;ILjava/lang/Object;)Ldev/deftu/textile/TextContent$Literal;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildren ()Ljava/util/List;
+	public fun getString ()Ljava/lang/String;
+	public final fun getText ()Ljava/lang/String;
+	public fun getType ()Ldev/deftu/textile/TextContent$ContentType;
+	public fun hashCode ()I
+	public fun isAtomic ()Z
+	public fun toString ()Ljava/lang/String;
+	public fun visit (Ldev/deftu/textile/StringVisitor$Plain;)V
+	public fun visit (Ldev/deftu/textile/StringVisitor$Styled;Ldev/deftu/textile/TextStyle;)V
+	public fun withChildren (Ljava/util/List;)Ldev/deftu/textile/TextContent;
+}
+
+public abstract interface class dev/deftu/textile/TextContent$Plain : dev/deftu/textile/TextContent {
+	public static final field Companion Ldev/deftu/textile/TextContent$Plain$Companion;
+	public static final field TYPE Ldev/deftu/textile/TextContent$ContentType;
+	public fun getType ()Ldev/deftu/textile/TextContent$ContentType;
+}
+
+public final class dev/deftu/textile/TextContent$Plain$Companion {
+}
+
+public final class dev/deftu/textile/TextContent$Plain$DefaultImpls {
+	public static fun getChildren (Ldev/deftu/textile/TextContent$Plain;)Ljava/util/List;
+	public static fun getString (Ldev/deftu/textile/TextContent$Plain;)Ljava/lang/String;
+	public static fun getType (Ldev/deftu/textile/TextContent$Plain;)Ldev/deftu/textile/TextContent$ContentType;
+	public static fun isAtomic (Ldev/deftu/textile/TextContent$Plain;)Z
+	public static fun withChildren (Ldev/deftu/textile/TextContent$Plain;Ljava/util/List;)Ldev/deftu/textile/TextContent;
+}
+
+public final class dev/deftu/textile/TextDepthException : java/lang/IllegalStateException {
+	public fun <init> (I)V
+	public final fun getDepth ()I
+}
+
+public final class dev/deftu/textile/TextLimits {
+	public static final field INSTANCE Ldev/deftu/textile/TextLimits;
+	public static final field MAX_DEPTH I
+}
+
+public final class dev/deftu/textile/TextRun {
+	public fun <init> (Ljava/lang/String;Ldev/deftu/textile/TextStyle;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ldev/deftu/textile/TextStyle;
+	public final fun copy (Ljava/lang/String;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/TextRun;
+	public static synthetic fun copy$default (Ldev/deftu/textile/TextRun;Ljava/lang/String;Ldev/deftu/textile/TextStyle;ILjava/lang/Object;)Ldev/deftu/textile/TextRun;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getContent ()Ljava/lang/String;
+	public final fun getStyle ()Ldev/deftu/textile/TextStyle;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/TextStyle {
+	public static final field Companion Ldev/deftu/textile/TextStyle$Companion;
+	public static final field EMPTY Ldev/deftu/textile/TextStyle;
+	public synthetic fun <init> (Ljava/util/Map;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun contains (Ldev/deftu/textile/TextStyle$PropertyKey;)Z
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun filter (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/TextStyle;
+	public final fun get (Ldev/deftu/textile/TextStyle$PropertyKey;)Ldev/deftu/textile/TextStyle$Property;
+	public final fun getKeys ()Ljava/util/Set;
+	public final fun getProperties ()Ljava/util/List;
+	public fun hashCode ()I
+	public final fun inheritFrom (Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/TextStyle;
+	public final fun isEmpty ()Z
+	public final fun isNotEmpty ()Z
+	public static final fun of (Ljava/lang/Iterable;)Ldev/deftu/textile/TextStyle;
+	public static final fun of ([Ldev/deftu/textile/TextStyle$Property;)Ldev/deftu/textile/TextStyle;
+	public final fun overriddenBy (Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/TextStyle;
+	public fun toString ()Ljava/lang/String;
+	public final fun valueOf (Ldev/deftu/textile/TextStyle$PropertyKey;)Ljava/lang/Object;
+	public final fun with ([Ldev/deftu/textile/TextStyle$Property;)Ldev/deftu/textile/TextStyle;
+	public final fun without ([Ldev/deftu/textile/TextStyle$PropertyKey;)Ldev/deftu/textile/TextStyle;
+}
+
+public final class dev/deftu/textile/TextStyle$Companion {
+	public final fun of (Ljava/lang/Iterable;)Ldev/deftu/textile/TextStyle;
+	public final fun of ([Ldev/deftu/textile/TextStyle$Property;)Ldev/deftu/textile/TextStyle;
+}
+
+public final class dev/deftu/textile/TextStyle$Property {
+	public fun <init> (Ldev/deftu/textile/TextStyle$PropertyKey;Ljava/lang/Object;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getKey ()Ldev/deftu/textile/TextStyle$PropertyKey;
+	public final fun getValue ()Ljava/lang/Object;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/TextStyle$PropertyKey {
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getNamespace ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class dev/deftu/textile/TextStyleBuilder {
+	public static final field Companion Ldev/deftu/textile/TextStyleBuilder$Companion;
+	public static final field EMPTY Ldev/deftu/textile/TextStyleBuilder;
+	public abstract fun build ()Ldev/deftu/textile/TextStyle;
+}
+
+public final class dev/deftu/textile/TextStyleBuilder$Companion {
+}
+
+public final class dev/deftu/textile/render/CollapseMode : java/lang/Enum {
+	public static final field AUTO Ldev/deftu/textile/render/CollapseMode;
+	public static final field DELTA Ldev/deftu/textile/render/CollapseMode;
+	public static final field SCOPED Ldev/deftu/textile/render/CollapseMode;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Ldev/deftu/textile/render/CollapseMode;
+	public static fun values ()[Ldev/deftu/textile/render/CollapseMode;
+}
+
+public final class dev/deftu/textile/render/MarkupRenderer : dev/deftu/textile/render/TextRenderer {
+	public fun <init> (Ldev/deftu/textile/render/StyleSyntax;)V
+	public fun <init> (Ldev/deftu/textile/render/StyleSyntax;Ldev/deftu/textile/render/CollapseMode;)V
+	public synthetic fun <init> (Ldev/deftu/textile/render/StyleSyntax;Ldev/deftu/textile/render/CollapseMode;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun render (Ldev/deftu/textile/Text;)Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/render/PlainTextRenderer : dev/deftu/textile/render/TextRenderer {
+	public static final field INSTANCE Ldev/deftu/textile/render/PlainTextRenderer;
+	public fun render (Ldev/deftu/textile/Text;)Ljava/lang/String;
+}
+
+public abstract interface class dev/deftu/textile/render/StyleSyntax {
+	public abstract fun close (Ldev/deftu/textile/TextStyle$Property;)Ljava/lang/String;
+	public fun escape (Ljava/lang/String;Ldev/deftu/textile/TextStyle;)Ljava/lang/String;
+	public abstract fun handles (Ldev/deftu/textile/TextStyle$PropertyKey;)Z
+	public fun interrupts (Ldev/deftu/textile/TextStyle$Property;Ldev/deftu/textile/TextStyle$Property;Z)Z
+	public fun isLiteral (Ldev/deftu/textile/TextStyle$Property;)Z
+	public fun linePrefix (Ldev/deftu/textile/TextStyle$Property;)Ldev/deftu/textile/render/StyleSyntax$LinePrefix;
+	public abstract fun open (Ldev/deftu/textile/TextStyle$Property;)Ljava/lang/String;
+	public abstract fun order (Ldev/deftu/textile/TextStyle$PropertyKey;)I
+}
+
+public final class dev/deftu/textile/render/StyleSyntax$DefaultImpls {
+	public static fun escape (Ldev/deftu/textile/render/StyleSyntax;Ljava/lang/String;Ldev/deftu/textile/TextStyle;)Ljava/lang/String;
+	public static fun interrupts (Ldev/deftu/textile/render/StyleSyntax;Ldev/deftu/textile/TextStyle$Property;Ldev/deftu/textile/TextStyle$Property;Z)Z
+	public static fun isLiteral (Ldev/deftu/textile/render/StyleSyntax;Ldev/deftu/textile/TextStyle$Property;)Z
+	public static fun linePrefix (Ldev/deftu/textile/render/StyleSyntax;Ldev/deftu/textile/TextStyle$Property;)Ldev/deftu/textile/render/StyleSyntax$LinePrefix;
+}
+
+public final class dev/deftu/textile/render/StyleSyntax$LinePrefix {
+	public fun <init> (Ljava/lang/String;Z)V
+	public synthetic fun <init> (Ljava/lang/String;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Z
+	public final fun copy (Ljava/lang/String;Z)Ldev/deftu/textile/render/StyleSyntax$LinePrefix;
+	public static synthetic fun copy$default (Ldev/deftu/textile/render/StyleSyntax$LinePrefix;Ljava/lang/String;ZILjava/lang/Object;)Ldev/deftu/textile/render/StyleSyntax$LinePrefix;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getPerLine ()Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class dev/deftu/textile/render/TextRenderer {
+	public abstract fun render (Ldev/deftu/textile/Text;)Ljava/lang/String;
+}
+
