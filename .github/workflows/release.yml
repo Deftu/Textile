@@ -11,8 +11,17 @@ on:
           - Releases
           - Snapshots
 
+permissions:
+  contents: read
+
+# Two runs at once would publish the same version twice.
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   publish:
+    # The Apple targets only build on macOS.
     runs-on: macos-latest
     environment: Release
 
@@ -24,16 +33,29 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
-          java-version: '21'
+          # Minecraft 26.1 and newer need Java 25, and Loom checks the JVM that Gradle itself runs on.
+          java-version: '25'
+
+      - name: Validate Gradle wrapper
+        uses: gradle/actions/wrapper-validation@v4
 
       - name: Set up Gradle caching
-        uses: gradle/actions/setup-gradle@v3
+        uses: gradle/actions/setup-gradle@v4
 
       - name: Grant execute permission for Gradle wrapper
         run: chmod +x ./gradlew
 
-      - name: Run publish task
+      - name: Publish the libraries
         env:
           DEFTU_PUBLISHING_USERNAME: ${{ secrets.DEFTU_PUBLISHING_USERNAME }}
           DEFTU_PUBLISHING_PASSWORD: ${{ secrets.DEFTU_PUBLISHING_PASSWORD }}
         run: ./gradlew publishAllPublicationsToDeftu${{ github.event.inputs.repository }}Repository
+
+      - name: Publish the mod
+        env:
+          DEFTU_PUBLISHING_USERNAME: ${{ secrets.DEFTU_PUBLISHING_USERNAME }}
+          DEFTU_PUBLISHING_PASSWORD: ${{ secrets.DEFTU_PUBLISHING_PASSWORD }}
+        run: >-
+          ./gradlew -p minecraft-platform publishAllPublicationsTo${{ github.event.inputs.repository }}Repository
+          "-Pdeftu.maven.username=$DEFTU_PUBLISHING_USERNAME"
+          "-Pdeftu.maven.token=$DEFTU_PUBLISHING_PASSWORD"
