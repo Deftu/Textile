@@ -1,8 +1,7 @@
 # Textile
 
-Kotlin-first text interfacing library. Minimal, fast and portable. No magic, just build text, style it, and ship it.
-
----
+Textile is a Kotlin library for styled text. Build a message once, then show it in Minecraft, Discord, a terminal or
+Compose.
 
 [![CurseForge Badge](https://raw.githubusercontent.com/intergrav/devins-badges/v2/assets/cozy/available/curseforge_64h.png)](https://www.curseforge.com/minecraft/mc-mods/textile)
 [![Modrinth Badge](https://raw.githubusercontent.com/intergrav/devins-badges/v2/assets/cozy/available/modrinth_64h.png)](https://modrinth.com/mod/textile-lib)  
@@ -10,165 +9,82 @@ Kotlin-first text interfacing library. Minimal, fast and portable. No magic, jus
 [![GitHub Badge](https://raw.githubusercontent.com/intergrav/devins-badges/v2/assets/cozy/social/github-singular_64h.png)](https://github.com/Deftu/Textile)  
 [![Ko-Fi Badge](https://raw.githubusercontent.com/intergrav/devins-badges/v2/assets/cozy/donate/kofi-singular_64h.png)](https://ko-fi.com/Deftu)
 
----
+```kotlin
+val welcome = MCText {
+    color(TextColors.GRAY)
+    +"Welcome back, Steve! "
+    literal("[Rules]") {
+        color(TextColors.AQUA)
+        hover("Read them before you play")
+        runCommand("/rules")
+    }
+}
+
+val component = welcome.asVanilla()    // a Minecraft component
+val legacy = welcome.toLegacyString()  // a string with § codes
+```
+
+## Modules
+
+| Artifact | Use it for |
+| --- | --- |
+| `textile` | Text, styles and renderers. Every other module includes it. |
+| `textile-ansi` | Terminals |
+| `textile-discord` | Discord messages |
+| `textile-compose` | Compose Multiplatform |
+| `textile-minecraft` | Minecraft colours, styles, translations and `§` codes, without the game |
+| `textile-compose-minecraft` | Minecraft text in Compose |
+| `textile-minecraft-platform-<minecraft>-<loader>` | Minecraft mods. Converts to and from the game's own text and Adventure. |
+
+The mod runs on Fabric, NeoForge, Forge and Ornithe. See the
+[supported Minecraft versions](docs/minecraft-mod.md#supported-versions).
 
 ## Installation
 
-### Repository
+![Latest version](https://maven.deftu.dev/api/badge/latest/releases/dev/deftu/textile?color=C33F3F&name=Textile)
 
+```kts
+repositories {
+    mavenCentral()
+    maven("https://maven.deftu.dev/releases")
+}
 
-<details>
-    <summary>Groovy (.gradle)</summary>
-
-```gradle
-maven {
-    name = "Deftu Releases"
-    url = "https://maven.deftu.dev/releases"
+dependencies {
+    implementation("dev.deftu:textile-discord:<version>")
 }
 ```
-</details>
 
 <details>
-    <summary>Kotlin (.gradle.kts)</summary>
+    <summary>Groovy</summary>
 
-```kotlin
-maven(url = "https://maven.deftu.dev/releases") {
-    name = "Deftu Releases"
+```gradle
+repositories {
+    mavenCentral()
+    maven { url = "https://maven.deftu.dev/releases" }
+}
+
+dependencies {
+    implementation "dev.deftu:textile-discord:<version>"
 }
 ```
-</details>
-
-### Dependency
-
-![Repository badge](https://maven.deftu.dev/api/badge/latest/releases/dev/deftu/textile?color=C33F3F&name=Textile)
-
-<details>
-    <summary>Groovy (.gradle)</summary>
-
-```gradle
-implementation "dev.deftu:textile:<version>"
-```
 
 </details>
 
-<details>
-    <summary>Kotlin (.gradle.kts)</summary>
+The Compose modules also need `google()`. For a Minecraft mod, follow the [mod setup](docs/minecraft-mod.md#setup)
+instead.
 
-```gradle
-implementation("dev.deftu:textile:<version>")
-```
+## Documentation
 
-</details>
-
-### Minecraft Dependency
-
-<details>
-    <summary>Minecraft versions & mod loaders</summary>
-
-- 1.21.9 NeoForge    (1.21.9-neoforge)
-- 1.21.9 Fabric      (1.21.9-fabric)
-- 1.21.8 NeoForge    (1.21.8-neoforge)
-- 1.21.8 Fabric      (1.21.8-fabric)
-- 1.21.7 NeoForge    (1.21.7-neoforge)
-- 1.21.7 Fabric      (1.21.7-fabric)
-- 1.21.6 NeoForge    (1.21.6-neoforge)
-- 1.21.6 Fabric      (1.21.6-fabric)
-- 1.21.5 NeoForge    (1.21.5-neoforge)
-- 1.21.5 Fabric      (1.21.5-fabric)
-- 1.21.4 NeoForge    (1.21.4-neoforge)
-- 1.21.4 Fabric      (1.21.4-fabric)
-- 1.21.1 NeoForge    (1.21.1-neoforge)
-- 1.21.1 Fabric      (1.21.1-fabric)
-- 1.20.6 NeoForge    (1.20.6-neoforge)
-- 1.20.6 Fabric      (1.20.6-fabric)
-- 1.20.4 NeoForge    (1.20.4-neoforge)
-- 1.20.4 Forge       (1.20.4-forge)
-- 1.20.4 Fabric      (1.20.4-fabric)
-- 1.20.1 Forge       (1.20.1-forge)
-- 1.20.1 Fabric      (1.20.1-fabric)
-- 1.19.4 Forge       (1.19.4-forge)
-- 1.19.4 Fabric      (1.19.4-fabric)
-- 1.19.2 Forge       (1.19.2-forge)
-- 1.19.2 Fabric      (1.19.2-fabric)
-- 1.18.2 Forge       (1.18.2-forge)
-- 1.18.2 Fabric      (1.18.2-fabric)
-- 1.17.1 Forge       (1.17.1-forge)
-- 1.17.1 Fabric      (1.17.1-fabric)
-- 1.16.5 Forge       (1.16.5-forge)
-- 1.16.5 Fabric      (1.16.5-fabric)
-- 1.12.2 Forge       (1.12.2-forge)
-- 1.12.2 Fabric      (1.12.2-fabric)
-- 1.8.9  Forge       (1.8.9-forge)
-- 1.8.9  Fabric      (1.8.9-fabric)
-
-</details>
-
-<details>
-    <summary>Groovy (.gradle)</summary>
-
-```gradle
-// f.ex "dev.deftu:textile-1.19.4-fabric:1.0.0"
-modImplementation "dev.deftu:textile-<minecraft.version>-<loader>:<version>"
-```
-
-</details>
-
-<details>
-    <summary>Kotlin (.gradle.kts)</summary>
-
-```gradle
-// f.ex "dev.deftu:textile-1.19.4-fabric:1.0.0"
-modImplementation("dev.deftu:textile-<minecraft.version>-<loader>:<version>")
-```
-
-</details>
-
-## API TL;DR
-
-Textile revolves around three primary concepts:
-- `Text`: Node with `content`, `style` and potentially `siblings`.
-- `TextStyle`: Map of properties that define how your text looks and is outputted when converted to a string.
-- `StringVisitor`: Visit leaf strings, whether they be given to you raw or styled.
-
-The following examples make use of the Minecraft module.
-
-### Building text
-
-```kotlin
-import dev.deftu.textile.Text
-import dev.deftu.textile.minecraft.MCTextStyle
-import dev.deftu.textile.minecraft.TextColors
-
-val message = Text.literal("Hello, ")
-    .append(Text.literal("world").setStyle(MCTextStyle.color(TextColors.RED).bold()))
-    .append(Text.literal("!"))
-```
-
-### Visiting strings (in render order)
-
-```kotlin
-import dev.deftu.textile.TextStyle
-
-message.visit({ content, style ->
-    println("$content | $style")
-    // Returns Unit from println, which is effectively a "keep going" signal
-}, TextStyle.EMPTY)
-```
-
-### Collapsing into a single string value / into legacy codes
-
-```kotlin
-val content = message.collapseToString()
-```
-
-### Converting your `Text` into a Minecraft component using the Minecraft module
-
-```kotlin
-import dev.deftu.textile.minecraft.MCText
-
-val component = MCText.convert(message) // Textile -> Vanilla Component
-// val back = MCText.wrap(component) // Vanilla Component -> Textile
-```
+- [Getting started](docs/getting-started.md)
+- [Working with text](docs/text.md)
+- [Discord](docs/discord.md)
+- [Terminals](docs/ansi.md)
+- [Minecraft text](docs/minecraft.md)
+- [Minecraft mods](docs/minecraft-mod.md)
+- [Adventure](docs/adventure.md)
+- [Compose](docs/compose.md)
+- [Mapping styles between targets](docs/style-mapping.md)
+- [Adding your own target](docs/custom-targets.md)
 
 ---
 
@@ -177,6 +93,6 @@ val component = MCText.convert(message) // Textile -> Vanilla Component
 ---
 
 **This project is licensed under [AGPL-3.0-or-later][agpl]**\
-**&copy; 2025 Deftu**
+**&copy; 2026 Deftu**
 
 [agpl]: LICENSE.md
