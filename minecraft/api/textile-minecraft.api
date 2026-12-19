@@ -1,0 +1,505 @@
+public abstract interface class dev/deftu/textile/minecraft/ClickEvent {
+}
+
+public final class dev/deftu/textile/minecraft/ClickEvent$ChangePage : dev/deftu/textile/minecraft/ClickEvent {
+	public fun <init> (I)V
+	public final fun component1 ()I
+	public final fun copy (I)Ldev/deftu/textile/minecraft/ClickEvent$ChangePage;
+	public static synthetic fun copy$default (Ldev/deftu/textile/minecraft/ClickEvent$ChangePage;IILjava/lang/Object;)Ldev/deftu/textile/minecraft/ClickEvent$ChangePage;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getPage ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/minecraft/ClickEvent$CopyToClipboard : dev/deftu/textile/minecraft/ClickEvent {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/deftu/textile/minecraft/ClickEvent$CopyToClipboard;
+	public static synthetic fun copy$default (Ldev/deftu/textile/minecraft/ClickEvent$CopyToClipboard;Ljava/lang/String;ILjava/lang/Object;)Ldev/deftu/textile/minecraft/ClickEvent$CopyToClipboard;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/minecraft/ClickEvent$OpenFile : dev/deftu/textile/minecraft/ClickEvent {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/deftu/textile/minecraft/ClickEvent$OpenFile;
+	public static synthetic fun copy$default (Ldev/deftu/textile/minecraft/ClickEvent$OpenFile;Ljava/lang/String;ILjava/lang/Object;)Ldev/deftu/textile/minecraft/ClickEvent$OpenFile;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getPath ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/minecraft/ClickEvent$OpenUrl : dev/deftu/textile/minecraft/ClickEvent {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/deftu/textile/minecraft/ClickEvent$OpenUrl;
+	public static synthetic fun copy$default (Ldev/deftu/textile/minecraft/ClickEvent$OpenUrl;Ljava/lang/String;ILjava/lang/Object;)Ldev/deftu/textile/minecraft/ClickEvent$OpenUrl;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getUrl ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/minecraft/ClickEvent$RunCommand : dev/deftu/textile/minecraft/ClickEvent {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/deftu/textile/minecraft/ClickEvent$RunCommand;
+	public static synthetic fun copy$default (Ldev/deftu/textile/minecraft/ClickEvent$RunCommand;Ljava/lang/String;ILjava/lang/Object;)Ldev/deftu/textile/minecraft/ClickEvent$RunCommand;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCommand ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/minecraft/ClickEvent$SuggestCommand : dev/deftu/textile/minecraft/ClickEvent {
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/deftu/textile/minecraft/ClickEvent$SuggestCommand;
+	public static synthetic fun copy$default (Ldev/deftu/textile/minecraft/ClickEvent$SuggestCommand;Ljava/lang/String;ILjava/lang/Object;)Ldev/deftu/textile/minecraft/ClickEvent$SuggestCommand;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCommand ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/minecraft/ConversionsKt {
+	public static final fun toLegacyString (Ldev/deftu/textile/Text;Ldev/deftu/textile/minecraft/LegacyTextRenderer;)Ljava/lang/String;
+	public static synthetic fun toLegacyString$default (Ldev/deftu/textile/Text;Ldev/deftu/textile/minecraft/LegacyTextRenderer;ILjava/lang/Object;)Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/minecraft/FormattingCodes {
+	public static final field AQUA Ljava/lang/String;
+	public static final field BLACK Ljava/lang/String;
+	public static final field BLUE Ljava/lang/String;
+	public static final field BOLD Ljava/lang/String;
+	public static final field COLOR_CHAR C
+	public static final field DARK_AQUA Ljava/lang/String;
+	public static final field DARK_BLUE Ljava/lang/String;
+	public static final field DARK_GRAY Ljava/lang/String;
+	public static final field DARK_GREEN Ljava/lang/String;
+	public static final field DARK_PURPLE Ljava/lang/String;
+	public static final field DARK_RED Ljava/lang/String;
+	public static final field GOLD Ljava/lang/String;
+	public static final field GRAY Ljava/lang/String;
+	public static final field GREEN Ljava/lang/String;
+	public static final field HEX Ljava/lang/String;
+	public static final field INSTANCE Ldev/deftu/textile/minecraft/FormattingCodes;
+	public static final field ITALIC Ljava/lang/String;
+	public static final field LIGHT_PURPLE Ljava/lang/String;
+	public static final field OBFUSCATED Ljava/lang/String;
+	public static final field RED Ljava/lang/String;
+	public static final field RESET Ljava/lang/String;
+	public static final field STRIKETHROUGH Ljava/lang/String;
+	public static final field UNDERLINED Ljava/lang/String;
+	public static final field WHITE Ljava/lang/String;
+	public static final field YELLOW Ljava/lang/String;
+	public static final fun applyCode (CLdev/deftu/textile/minecraft/MCTextStyle;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public static final fun applyCode (Ljava/lang/String;Ldev/deftu/textile/minecraft/MCTextStyle;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public static final fun codeToColor (C)Ldev/deftu/textile/minecraft/TextColor;
+	public static final fun codeToColor (Ljava/lang/String;)Ldev/deftu/textile/minecraft/TextColor;
+	public final fun getCOLOR_CODE_PATTERN ()Lkotlin/text/Regex;
+	public final fun getHEX_CODE_PATTERN ()Lkotlin/text/Regex;
+	public static final fun hexCode (I)Ljava/lang/String;
+	public static final fun strip (Ljava/lang/String;)Ljava/lang/String;
+	public static final fun stripColor (Ljava/lang/String;)Ljava/lang/String;
+	public static final fun stripFormatting (Ljava/lang/String;)Ljava/lang/String;
+	public static final fun translateAlternateColorCodes (CLjava/lang/String;)Ljava/lang/String;
+}
+
+public abstract interface class dev/deftu/textile/minecraft/HoverEvent {
+}
+
+public final class dev/deftu/textile/minecraft/HoverEvent$ShowText : dev/deftu/textile/minecraft/HoverEvent {
+	public fun <init> (Ldev/deftu/textile/Text;)V
+	public final fun component1 ()Ldev/deftu/textile/Text;
+	public final fun copy (Ldev/deftu/textile/Text;)Ldev/deftu/textile/minecraft/HoverEvent$ShowText;
+	public static synthetic fun copy$default (Ldev/deftu/textile/minecraft/HoverEvent$ShowText;Ldev/deftu/textile/Text;ILjava/lang/Object;)Ldev/deftu/textile/minecraft/HoverEvent$ShowText;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ldev/deftu/textile/Text;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/minecraft/KeybindTextContent : dev/deftu/textile/TextContent {
+	public static final field Companion Ldev/deftu/textile/minecraft/KeybindTextContent$Companion;
+	public static final field TYPE Ldev/deftu/textile/TextContent$ContentType;
+	public fun <init> (Ljava/lang/String;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildren ()Ljava/util/List;
+	public final fun getKey ()Ljava/lang/String;
+	public final fun getResolved ()Ljava/lang/String;
+	public fun getString ()Ljava/lang/String;
+	public fun getType ()Ldev/deftu/textile/TextContent$ContentType;
+	public fun hashCode ()I
+	public fun isAtomic ()Z
+	public fun toString ()Ljava/lang/String;
+	public fun visit (Ldev/deftu/textile/StringVisitor$Plain;)V
+	public fun visit (Ldev/deftu/textile/StringVisitor$Styled;Ldev/deftu/textile/TextStyle;)V
+	public fun withChildren (Ljava/util/List;)Ldev/deftu/textile/TextContent;
+}
+
+public final class dev/deftu/textile/minecraft/KeybindTextContent$Companion {
+}
+
+public final class dev/deftu/textile/minecraft/LegacyTextRenderer : dev/deftu/textile/render/TextRenderer {
+	public static final field Companion Ldev/deftu/textile/minecraft/LegacyTextRenderer$Companion;
+	public static final field DEFAULT Ldev/deftu/textile/minecraft/LegacyTextRenderer;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/Boolean;)V
+	public fun <init> (Ljava/lang/Boolean;Z)V
+	public fun <init> (Ljava/lang/Boolean;ZZ)V
+	public synthetic fun <init> (Ljava/lang/Boolean;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getHexColors ()Ljava/lang/Boolean;
+	public final fun getResetEachRun ()Z
+	public final fun getStripSectionSigns ()Z
+	public fun render (Ldev/deftu/textile/Text;)Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/minecraft/LegacyTextRenderer$Companion {
+}
+
+public final class dev/deftu/textile/minecraft/MCText {
+	public static final field INSTANCE Ldev/deftu/textile/minecraft/MCText;
+	public static final fun empty ()Ldev/deftu/textile/MutableText;
+	public static final fun expandCodes (Ldev/deftu/textile/Text;)Ldev/deftu/textile/Text;
+	public final fun invoke (Ldev/deftu/textile/TextStyle;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/MutableText;
+	public final fun invoke (Ldev/deftu/textile/TextStyleBuilder;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/MutableText;
+	public static synthetic fun invoke$default (Ldev/deftu/textile/minecraft/MCText;Ldev/deftu/textile/TextStyle;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ldev/deftu/textile/MutableText;
+	public static final fun keybind (Ljava/lang/String;)Ldev/deftu/textile/MutableText;
+	public static final fun keybind (Ljava/lang/String;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/MutableText;
+	public static final fun literal (Ljava/lang/String;)Ldev/deftu/textile/MutableText;
+	public static final fun literal (Ljava/lang/String;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/MutableText;
+	public static final fun literal (Ljava/lang/String;Ldev/deftu/textile/minecraft/MCTextStyle;)Ldev/deftu/textile/MutableText;
+	public static final fun literal (Ljava/lang/String;Ldev/deftu/textile/minecraft/TextColor;)Ldev/deftu/textile/MutableText;
+	public static final fun parse (Ljava/lang/String;)Ldev/deftu/textile/Text;
+	public static final fun parse (Ljava/lang/String;Ldev/deftu/textile/minecraft/MCTextStyle;)Ldev/deftu/textile/Text;
+	public static synthetic fun parse$default (Ljava/lang/String;Ldev/deftu/textile/minecraft/MCTextStyle;ILjava/lang/Object;)Ldev/deftu/textile/Text;
+	public static final fun render (Ldev/deftu/textile/Text;)Ljava/lang/String;
+	public static final fun render (Ldev/deftu/textile/Text;Ldev/deftu/textile/minecraft/LegacyTextRenderer;)Ljava/lang/String;
+	public static synthetic fun render$default (Ldev/deftu/textile/Text;Ldev/deftu/textile/minecraft/LegacyTextRenderer;ILjava/lang/Object;)Ljava/lang/String;
+	public static final fun score (Ljava/lang/String;Ljava/lang/String;)Ldev/deftu/textile/MutableText;
+	public static final fun score (Ljava/lang/String;Ljava/lang/String;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/MutableText;
+	public static final fun selector (Ljava/lang/String;)Ldev/deftu/textile/MutableText;
+	public static final fun selector (Ljava/lang/String;Ldev/deftu/textile/Text;)Ldev/deftu/textile/MutableText;
+	public static synthetic fun selector$default (Ljava/lang/String;Ldev/deftu/textile/Text;ILjava/lang/Object;)Ldev/deftu/textile/MutableText;
+	public static final fun translatable (Ljava/lang/String;Ldev/deftu/textile/TextStyle;[Ljava/lang/Object;)Ldev/deftu/textile/MutableText;
+	public static final fun translatable (Ljava/lang/String;[Ljava/lang/Object;)Ldev/deftu/textile/MutableText;
+	public static final fun translatableWithFallback (Ljava/lang/String;Ljava/lang/String;Ldev/deftu/textile/TextStyle;[Ljava/lang/Object;)Ldev/deftu/textile/MutableText;
+	public static final fun translatableWithFallback (Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)Ldev/deftu/textile/MutableText;
+}
+
+public final class dev/deftu/textile/minecraft/MCTextBuilder : dev/deftu/textile/AbstractTextBuilder {
+	public fun <init> ()V
+	public fun <init> (Ldev/deftu/textile/TextContent;)V
+	public fun <init> (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;)V
+	public synthetic fun <init> (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun bold ()Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun bold (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun bold (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun bold (Z)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public static synthetic fun bold$default (Ldev/deftu/textile/minecraft/MCTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun clickEvent (Ldev/deftu/textile/minecraft/ClickEvent;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun color (I)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun color (Ldev/deftu/textile/minecraft/TextColor;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun copyToClipboard (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public synthetic fun create (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun font (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun hover (Ldev/deftu/textile/Text;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun hover (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun hover (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun hoverEvent (Ldev/deftu/textile/minecraft/HoverEvent;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun insertion (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun italic ()Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun italic (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun italic (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun italic (Z)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public static synthetic fun italic$default (Ldev/deftu/textile/minecraft/MCTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun keybind (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun literal (Ljava/lang/String;Ldev/deftu/textile/minecraft/TextColor;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun obfuscated ()Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun obfuscated (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun obfuscated (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun obfuscated (Z)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public static synthetic fun obfuscated$default (Ldev/deftu/textile/minecraft/MCTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun openUrl (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun runCommand (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun score (Ljava/lang/String;Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun selector (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun selector (Ljava/lang/String;Ldev/deftu/textile/Text;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public static synthetic fun selector$default (Ldev/deftu/textile/minecraft/MCTextBuilder;Ljava/lang/String;Ldev/deftu/textile/Text;ILjava/lang/Object;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public synthetic fun self ()Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun shadowColor (I)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun strikethrough ()Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun strikethrough (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun strikethrough (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun strikethrough (Z)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public static synthetic fun strikethrough$default (Ldev/deftu/textile/minecraft/MCTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun suggestCommand (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun translatable (Ljava/lang/String;[Ljava/lang/Object;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun translatableWithFallback (Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun underlined ()Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun underlined (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun underlined (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public final fun underlined (Z)Ldev/deftu/textile/minecraft/MCTextBuilder;
+	public static synthetic fun underlined$default (Ldev/deftu/textile/minecraft/MCTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/minecraft/MCTextBuilder;
+}
+
+public final class dev/deftu/textile/minecraft/MCTextStyle : dev/deftu/textile/TextStyleBuilder {
+	public static final field Companion Ldev/deftu/textile/minecraft/MCTextStyle$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/Boolean;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ldev/deftu/textile/minecraft/TextColor;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ldev/deftu/textile/minecraft/TextColor;Ldev/deftu/textile/minecraft/ClickEvent;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ldev/deftu/textile/minecraft/TextColor;Ldev/deftu/textile/minecraft/ClickEvent;Ldev/deftu/textile/minecraft/HoverEvent;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ldev/deftu/textile/minecraft/TextColor;Ldev/deftu/textile/minecraft/ClickEvent;Ldev/deftu/textile/minecraft/HoverEvent;Ljava/lang/String;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ldev/deftu/textile/minecraft/TextColor;Ldev/deftu/textile/minecraft/ClickEvent;Ldev/deftu/textile/minecraft/HoverEvent;Ljava/lang/String;Ljava/lang/String;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ldev/deftu/textile/minecraft/TextColor;Ldev/deftu/textile/minecraft/ClickEvent;Ldev/deftu/textile/minecraft/HoverEvent;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;)V
+	public synthetic fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ldev/deftu/textile/minecraft/TextColor;Ldev/deftu/textile/minecraft/ClickEvent;Ldev/deftu/textile/minecraft/HoverEvent;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun bold ()Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun bold (Ljava/lang/Boolean;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public static synthetic fun bold$default (Ldev/deftu/textile/minecraft/MCTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public fun build ()Ldev/deftu/textile/TextStyle;
+	public final fun clickEvent (Ldev/deftu/textile/minecraft/ClickEvent;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun color (I)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun color (Ldev/deftu/textile/minecraft/TextColor;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun component1 ()Ljava/lang/Boolean;
+	public final fun component10 ()Ljava/lang/String;
+	public final fun component11 ()Ljava/lang/Integer;
+	public final fun component2 ()Ljava/lang/Boolean;
+	public final fun component3 ()Ljava/lang/Boolean;
+	public final fun component4 ()Ljava/lang/Boolean;
+	public final fun component5 ()Ljava/lang/Boolean;
+	public final fun component6 ()Ldev/deftu/textile/minecraft/TextColor;
+	public final fun component7 ()Ldev/deftu/textile/minecraft/ClickEvent;
+	public final fun component8 ()Ldev/deftu/textile/minecraft/HoverEvent;
+	public final fun component9 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ldev/deftu/textile/minecraft/TextColor;Ldev/deftu/textile/minecraft/ClickEvent;Ldev/deftu/textile/minecraft/HoverEvent;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public static synthetic fun copy$default (Ldev/deftu/textile/minecraft/MCTextStyle;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ldev/deftu/textile/minecraft/TextColor;Ldev/deftu/textile/minecraft/ClickEvent;Ldev/deftu/textile/minecraft/HoverEvent;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;ILjava/lang/Object;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun copyToClipboard (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun font (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public static final fun from (Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun getClickEvent ()Ldev/deftu/textile/minecraft/ClickEvent;
+	public final fun getColor ()Ldev/deftu/textile/minecraft/TextColor;
+	public final fun getFont ()Ljava/lang/String;
+	public final fun getHoverEvent ()Ldev/deftu/textile/minecraft/HoverEvent;
+	public final fun getInsertion ()Ljava/lang/String;
+	public final fun getShadowColor ()Ljava/lang/Integer;
+	public fun hashCode ()I
+	public final fun hover (Ldev/deftu/textile/Text;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun hover (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun hoverEvent (Ldev/deftu/textile/minecraft/HoverEvent;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun insertion (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun isBold ()Ljava/lang/Boolean;
+	public final fun isItalic ()Ljava/lang/Boolean;
+	public final fun isObfuscated ()Ljava/lang/Boolean;
+	public final fun isStrikethrough ()Ljava/lang/Boolean;
+	public final fun isUnderlined ()Ljava/lang/Boolean;
+	public final fun italic ()Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun italic (Ljava/lang/Boolean;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public static synthetic fun italic$default (Ldev/deftu/textile/minecraft/MCTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun obfuscated ()Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun obfuscated (Ljava/lang/Boolean;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public static synthetic fun obfuscated$default (Ldev/deftu/textile/minecraft/MCTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun openUrl (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun runCommand (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun shadowColor (Ljava/lang/Integer;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun strikethrough ()Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun strikethrough (Ljava/lang/Boolean;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public static synthetic fun strikethrough$default (Ldev/deftu/textile/minecraft/MCTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun suggestCommand (Ljava/lang/String;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public fun toString ()Ljava/lang/String;
+	public final fun underlined ()Ldev/deftu/textile/minecraft/MCTextStyle;
+	public final fun underlined (Ljava/lang/Boolean;)Ldev/deftu/textile/minecraft/MCTextStyle;
+	public static synthetic fun underlined$default (Ldev/deftu/textile/minecraft/MCTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/minecraft/MCTextStyle;
+}
+
+public final class dev/deftu/textile/minecraft/MCTextStyle$Companion {
+	public final fun from (Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/minecraft/MCTextStyle;
+}
+
+public final class dev/deftu/textile/minecraft/MCTextStyleProperties {
+	public static final field BOLD_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field CLICK_EVENT_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field COLOR_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field FONT_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field HOVER_EVENT_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field INSERTION_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field INSTANCE Ldev/deftu/textile/minecraft/MCTextStyleProperties;
+	public static final field ITALIC_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field NAMESPACE Ljava/lang/String;
+	public static final field OBFUSCATED_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field SHADOW_COLOR_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field STRIKETHROUGH_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field UNDERLINED_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final fun bold ()Ldev/deftu/textile/TextStyle$Property;
+	public static final fun bold (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun bold$default (ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun clickEvent (Ldev/deftu/textile/minecraft/ClickEvent;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun color (Ldev/deftu/textile/minecraft/TextColor;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun font (Ljava/lang/String;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun hoverEvent (Ldev/deftu/textile/minecraft/HoverEvent;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun insertion (Ljava/lang/String;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun italic ()Ldev/deftu/textile/TextStyle$Property;
+	public static final fun italic (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun italic$default (ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun obfuscated ()Ldev/deftu/textile/TextStyle$Property;
+	public static final fun obfuscated (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun obfuscated$default (ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun shadowColor (I)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun strikethrough ()Ldev/deftu/textile/TextStyle$Property;
+	public static final fun strikethrough (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun strikethrough$default (ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun underlined ()Ldev/deftu/textile/TextStyle$Property;
+	public static final fun underlined (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun underlined$default (ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+}
+
+public abstract interface class dev/deftu/textile/minecraft/MinecraftPlatform {
+	public static final field Companion Ldev/deftu/textile/minecraft/MinecraftPlatform$Companion;
+	public abstract fun getHasHexColors ()Z
+	public abstract fun getLanguage ()Ljava/lang/Object;
+	public abstract fun keybindName (Ljava/lang/String;)Ljava/lang/String;
+	public abstract fun scoreValue (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+	public abstract fun translate (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/minecraft/MinecraftPlatform$Companion {
+	public final fun getCurrent ()Ldev/deftu/textile/minecraft/MinecraftPlatform;
+	public final fun setCurrent (Ldev/deftu/textile/minecraft/MinecraftPlatform;)V
+}
+
+public final class dev/deftu/textile/minecraft/ScoreTextContent : dev/deftu/textile/TextContent {
+	public static final field Companion Ldev/deftu/textile/minecraft/ScoreTextContent$Companion;
+	public static final field TYPE Ldev/deftu/textile/TextContent$ContentType;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildren ()Ljava/util/List;
+	public final fun getHolder ()Ljava/lang/String;
+	public final fun getObjective ()Ljava/lang/String;
+	public final fun getResolved ()Ljava/lang/String;
+	public fun getString ()Ljava/lang/String;
+	public fun getType ()Ldev/deftu/textile/TextContent$ContentType;
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun isAtomic ()Z
+	public fun toString ()Ljava/lang/String;
+	public fun visit (Ldev/deftu/textile/StringVisitor$Plain;)V
+	public fun visit (Ldev/deftu/textile/StringVisitor$Styled;Ldev/deftu/textile/TextStyle;)V
+	public fun withChildren (Ljava/util/List;)Ldev/deftu/textile/TextContent;
+}
+
+public final class dev/deftu/textile/minecraft/ScoreTextContent$Companion {
+}
+
+public final class dev/deftu/textile/minecraft/SelectorTextContent : dev/deftu/textile/TextContent {
+	public static final field Companion Ldev/deftu/textile/minecraft/SelectorTextContent$Companion;
+	public static final field TYPE Ldev/deftu/textile/TextContent$ContentType;
+	public fun <init> (Ljava/lang/String;)V
+	public fun <init> (Ljava/lang/String;Ldev/deftu/textile/Text;)V
+	public synthetic fun <init> (Ljava/lang/String;Ldev/deftu/textile/Text;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildren ()Ljava/util/List;
+	public final fun getPattern ()Ljava/lang/String;
+	public final fun getSeparator ()Ldev/deftu/textile/Text;
+	public fun getString ()Ljava/lang/String;
+	public fun getType ()Ldev/deftu/textile/TextContent$ContentType;
+	public fun hashCode ()I
+	public fun isAtomic ()Z
+	public fun toString ()Ljava/lang/String;
+	public fun visit (Ldev/deftu/textile/StringVisitor$Plain;)V
+	public fun visit (Ldev/deftu/textile/StringVisitor$Styled;Ldev/deftu/textile/TextStyle;)V
+	public synthetic fun withChildren (Ljava/util/List;)Ldev/deftu/textile/TextContent;
+	public fun withChildren (Ljava/util/List;)Ldev/deftu/textile/minecraft/SelectorTextContent;
+}
+
+public final class dev/deftu/textile/minecraft/SelectorTextContent$Companion {
+}
+
+public final class dev/deftu/textile/minecraft/TextColor {
+	public fun <init> (I)V
+	public fun <init> (ILjava/lang/Character;)V
+	public fun <init> (ILjava/lang/Character;Z)V
+	public fun <init> (ILjava/lang/Character;ZZ)V
+	public synthetic fun <init> (ILjava/lang/Character;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBlue ()I
+	public final fun getCode ()Ljava/lang/Character;
+	public final fun getFormattingString ()Ljava/lang/String;
+	public final fun getGreen ()I
+	public final fun getHex ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getRed ()I
+	public final fun getRgb ()I
+	public fun hashCode ()I
+	public final fun isCodeStringifiable ()Z
+	public final fun isCustom ()Z
+	public fun toString ()Ljava/lang/String;
+	public final fun withFallback (Ldev/deftu/textile/minecraft/TextColor;)Ldev/deftu/textile/minecraft/TextColor;
+	public final fun withFallback (Ldev/deftu/textile/minecraft/TextColor;Z)Ldev/deftu/textile/minecraft/TextColor;
+	public static synthetic fun withFallback$default (Ldev/deftu/textile/minecraft/TextColor;Ldev/deftu/textile/minecraft/TextColor;ZILjava/lang/Object;)Ldev/deftu/textile/minecraft/TextColor;
+	public final fun withoutFallback ()Ldev/deftu/textile/minecraft/TextColor;
+}
+
+public final class dev/deftu/textile/minecraft/TextColors {
+	public static final field AQUA Ldev/deftu/textile/minecraft/TextColor;
+	public static final field BLACK Ldev/deftu/textile/minecraft/TextColor;
+	public static final field BLUE Ldev/deftu/textile/minecraft/TextColor;
+	public static final field DARK_AQUA Ldev/deftu/textile/minecraft/TextColor;
+	public static final field DARK_BLUE Ldev/deftu/textile/minecraft/TextColor;
+	public static final field DARK_GRAY Ldev/deftu/textile/minecraft/TextColor;
+	public static final field DARK_GREEN Ldev/deftu/textile/minecraft/TextColor;
+	public static final field DARK_PURPLE Ldev/deftu/textile/minecraft/TextColor;
+	public static final field DARK_RED Ldev/deftu/textile/minecraft/TextColor;
+	public static final field GOLD Ldev/deftu/textile/minecraft/TextColor;
+	public static final field GRAY Ldev/deftu/textile/minecraft/TextColor;
+	public static final field GREEN Ldev/deftu/textile/minecraft/TextColor;
+	public static final field INSTANCE Ldev/deftu/textile/minecraft/TextColors;
+	public static final field LIGHT_PURPLE Ldev/deftu/textile/minecraft/TextColor;
+	public static final field PRESETS Ljava/util/List;
+	public static final field RED Ldev/deftu/textile/minecraft/TextColor;
+	public static final field WHITE Ldev/deftu/textile/minecraft/TextColor;
+	public static final field YELLOW Ldev/deftu/textile/minecraft/TextColor;
+	public static final fun hex (Ljava/lang/String;)Ldev/deftu/textile/minecraft/TextColor;
+	public static final fun hexOrNull (Ljava/lang/String;)Ldev/deftu/textile/minecraft/TextColor;
+	public static final fun nearestPreset (I)Ldev/deftu/textile/minecraft/TextColor;
+	public static final fun presetOrNull (I)Ldev/deftu/textile/minecraft/TextColor;
+}
+
+public final class dev/deftu/textile/minecraft/TranslatableTextContent : dev/deftu/textile/TextContent {
+	public static final field Companion Ldev/deftu/textile/minecraft/TranslatableTextContent$Companion;
+	public static final field TYPE Ldev/deftu/textile/TextContent$ContentType;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+	public fun <init> (Ljava/lang/String;Ljava/util/List;)V
+	public fun <init> (Ljava/lang/String;[Ljava/lang/Object;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildren ()Ljava/util/List;
+	public final fun getFallback ()Ljava/lang/String;
+	public final fun getKey ()Ljava/lang/String;
+	public final fun getReplacements ()Ljava/util/List;
+	public fun getString ()Ljava/lang/String;
+	public fun getType ()Ldev/deftu/textile/TextContent$ContentType;
+	public fun hashCode ()I
+	public fun isAtomic ()Z
+	public fun toString ()Ljava/lang/String;
+	public fun visit (Ldev/deftu/textile/StringVisitor$Plain;)V
+	public fun visit (Ldev/deftu/textile/StringVisitor$Styled;Ldev/deftu/textile/TextStyle;)V
+	public synthetic fun withChildren (Ljava/util/List;)Ldev/deftu/textile/TextContent;
+	public fun withChildren (Ljava/util/List;)Ldev/deftu/textile/minecraft/TranslatableTextContent;
+}
+
+public final class dev/deftu/textile/minecraft/TranslatableTextContent$Companion {
+}
+
