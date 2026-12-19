@@ -1,0 +1,368 @@
+public final class dev/deftu/textile/discord/CodeBlock {
+	public static final field Companion Ldev/deftu/textile/discord/CodeBlock$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/deftu/textile/discord/CodeBlock;
+	public static synthetic fun copy$default (Ldev/deftu/textile/discord/CodeBlock;Ljava/lang/String;ILjava/lang/Object;)Ldev/deftu/textile/discord/CodeBlock;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getClosingTag ()Ljava/lang/String;
+	public final fun getLanguage ()Ljava/lang/String;
+	public final fun getOpeningTag ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static final fun orPlain (Ljava/lang/String;)Ldev/deftu/textile/discord/CodeBlock;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/discord/CodeBlock$Companion {
+	public final fun orPlain (Ljava/lang/String;)Ldev/deftu/textile/discord/CodeBlock;
+}
+
+public final class dev/deftu/textile/discord/DiscordMarkup : dev/deftu/textile/TextContent {
+	public static final field Companion Ldev/deftu/textile/discord/DiscordMarkup$Companion;
+	public static final field TYPE Ldev/deftu/textile/TextContent$ContentType;
+	public fun <init> (Ljava/lang/String;)V
+	public static final fun channel (J)Ldev/deftu/textile/discord/DiscordMarkup;
+	public static final fun channel (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public static synthetic fun copy$default (Ldev/deftu/textile/discord/DiscordMarkup;Ljava/lang/String;ILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public static final fun emoji (Ljava/lang/String;J)Ldev/deftu/textile/discord/DiscordMarkup;
+	public static final fun emoji (Ljava/lang/String;JZ)Ldev/deftu/textile/discord/DiscordMarkup;
+	public static final fun emoji (Ljava/lang/String;Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public static final fun emoji (Ljava/lang/String;Ljava/lang/String;Z)Ldev/deftu/textile/discord/DiscordMarkup;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getChildren ()Ljava/util/List;
+	public final fun getMarkup ()Ljava/lang/String;
+	public fun getString ()Ljava/lang/String;
+	public fun getType ()Ldev/deftu/textile/TextContent$ContentType;
+	public fun hashCode ()I
+	public fun isAtomic ()Z
+	public static final fun role (J)Ldev/deftu/textile/discord/DiscordMarkup;
+	public static final fun role (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public static final fun slashCommand (Ljava/lang/String;J)Ldev/deftu/textile/discord/DiscordMarkup;
+	public static final fun slashCommand (Ljava/lang/String;Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public static final fun timestamp (J)Ldev/deftu/textile/discord/DiscordMarkup;
+	public static final fun timestamp (JLdev/deftu/textile/discord/TimestampFormat;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public fun toString ()Ljava/lang/String;
+	public static final fun user (J)Ldev/deftu/textile/discord/DiscordMarkup;
+	public static final fun user (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public fun visit (Ldev/deftu/textile/StringVisitor$Plain;)V
+	public fun visit (Ldev/deftu/textile/StringVisitor$Styled;Ldev/deftu/textile/TextStyle;)V
+	public fun withChildren (Ljava/util/List;)Ldev/deftu/textile/TextContent;
+}
+
+public final class dev/deftu/textile/discord/DiscordMarkup$Companion {
+	public final fun channel (J)Ldev/deftu/textile/discord/DiscordMarkup;
+	public final fun channel (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public final fun emoji (Ljava/lang/String;J)Ldev/deftu/textile/discord/DiscordMarkup;
+	public final fun emoji (Ljava/lang/String;JZ)Ldev/deftu/textile/discord/DiscordMarkup;
+	public final fun emoji (Ljava/lang/String;Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public final fun emoji (Ljava/lang/String;Ljava/lang/String;Z)Ldev/deftu/textile/discord/DiscordMarkup;
+	public static synthetic fun emoji$default (Ldev/deftu/textile/discord/DiscordMarkup$Companion;Ljava/lang/String;JZILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public static synthetic fun emoji$default (Ldev/deftu/textile/discord/DiscordMarkup$Companion;Ljava/lang/String;Ljava/lang/String;ZILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public final fun role (J)Ldev/deftu/textile/discord/DiscordMarkup;
+	public final fun role (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public final fun slashCommand (Ljava/lang/String;J)Ldev/deftu/textile/discord/DiscordMarkup;
+	public final fun slashCommand (Ljava/lang/String;Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public final fun timestamp (J)Ldev/deftu/textile/discord/DiscordMarkup;
+	public final fun timestamp (JLdev/deftu/textile/discord/TimestampFormat;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public static synthetic fun timestamp$default (Ldev/deftu/textile/discord/DiscordMarkup$Companion;JLdev/deftu/textile/discord/TimestampFormat;ILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordMarkup;
+	public final fun user (J)Ldev/deftu/textile/discord/DiscordMarkup;
+	public final fun user (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordMarkup;
+}
+
+public final class dev/deftu/textile/discord/DiscordSyntax : dev/deftu/textile/render/StyleSyntax {
+	public static final field BOLD_FMT Ljava/lang/String;
+	public static final field CODE_BLOCK_FMT Ljava/lang/String;
+	public static final field Companion Ldev/deftu/textile/discord/DiscordSyntax$Companion;
+	public static final field INLINE_CODE_FMT Ljava/lang/String;
+	public static final field ITALIC_FMT Ljava/lang/String;
+	public static final field QUOTE_BLOCK_FMT Ljava/lang/String;
+	public static final field QUOTE_LINE_FMT Ljava/lang/String;
+	public static final field SPOILER_FMT Ljava/lang/String;
+	public static final field STRIKETHROUGH_FMT Ljava/lang/String;
+	public static final field SUBTEXT_FMT Ljava/lang/String;
+	public static final field UNDERLINED_FMT Ljava/lang/String;
+	public fun <init> ()V
+	public fun <init> (Z)V
+	public synthetic fun <init> (ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun close (Ldev/deftu/textile/TextStyle$Property;)Ljava/lang/String;
+	public fun escape (Ljava/lang/String;Ldev/deftu/textile/TextStyle;)Ljava/lang/String;
+	public final fun getEscapeContent ()Z
+	public fun handles (Ldev/deftu/textile/TextStyle$PropertyKey;)Z
+	public fun interrupts (Ldev/deftu/textile/TextStyle$Property;Ldev/deftu/textile/TextStyle$Property;Z)Z
+	public fun isLiteral (Ldev/deftu/textile/TextStyle$Property;)Z
+	public fun linePrefix (Ldev/deftu/textile/TextStyle$Property;)Ldev/deftu/textile/render/StyleSyntax$LinePrefix;
+	public fun open (Ldev/deftu/textile/TextStyle$Property;)Ljava/lang/String;
+	public fun order (Ldev/deftu/textile/TextStyle$PropertyKey;)I
+}
+
+public final class dev/deftu/textile/discord/DiscordSyntax$Companion {
+}
+
+public final class dev/deftu/textile/discord/DiscordText {
+	public static final field INSTANCE Ldev/deftu/textile/discord/DiscordText;
+	public static final field MAX_MESSAGE_LENGTH I
+	public static final field ZERO_WIDTH_SPACE C
+	public static final fun chunk (Ldev/deftu/textile/Text;)Ljava/util/List;
+	public static final fun chunk (Ldev/deftu/textile/Text;I)Ljava/util/List;
+	public static final fun chunk (Ldev/deftu/textile/Text;IZ)Ljava/util/List;
+	public static final fun chunk (Ljava/lang/String;)Ljava/util/List;
+	public static final fun chunk (Ljava/lang/String;I)Ljava/util/List;
+	public static synthetic fun chunk$default (Ldev/deftu/textile/Text;IZILjava/lang/Object;)Ljava/util/List;
+	public static synthetic fun chunk$default (Ljava/lang/String;IILjava/lang/Object;)Ljava/util/List;
+	public static final fun escape (Ljava/lang/String;)Ljava/lang/String;
+	public static final fun escapeCode (Ljava/lang/String;)Ljava/lang/String;
+	public final fun invoke (Ldev/deftu/textile/TextStyle;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/MutableText;
+	public final fun invoke (Ldev/deftu/textile/TextStyleBuilder;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/MutableText;
+	public static synthetic fun invoke$default (Ldev/deftu/textile/discord/DiscordText;Ldev/deftu/textile/TextStyle;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ldev/deftu/textile/MutableText;
+	public static final fun render (Ldev/deftu/textile/Text;)Ljava/lang/String;
+	public static final fun render (Ldev/deftu/textile/Text;Ldev/deftu/textile/render/CollapseMode;)Ljava/lang/String;
+	public static final fun render (Ldev/deftu/textile/Text;Ldev/deftu/textile/render/CollapseMode;Z)Ljava/lang/String;
+	public static synthetic fun render$default (Ldev/deftu/textile/Text;Ldev/deftu/textile/render/CollapseMode;ZILjava/lang/Object;)Ljava/lang/String;
+	public static final fun renderer ()Ldev/deftu/textile/render/TextRenderer;
+	public static final fun renderer (Ldev/deftu/textile/render/CollapseMode;)Ldev/deftu/textile/render/TextRenderer;
+	public static final fun renderer (Ldev/deftu/textile/render/CollapseMode;Z)Ldev/deftu/textile/render/TextRenderer;
+	public static synthetic fun renderer$default (Ldev/deftu/textile/render/CollapseMode;ZILjava/lang/Object;)Ldev/deftu/textile/render/TextRenderer;
+	public static final fun sanitizeUrl (Ljava/lang/String;)Ljava/lang/String;
+	public static final fun suppressMentions (Ljava/lang/String;)Ljava/lang/String;
+	public static final fun truncate (Ldev/deftu/textile/Text;)Ljava/lang/String;
+	public static final fun truncate (Ldev/deftu/textile/Text;I)Ljava/lang/String;
+	public static final fun truncate (Ldev/deftu/textile/Text;ILjava/lang/String;)Ljava/lang/String;
+	public static final fun truncate (Ldev/deftu/textile/Text;ILjava/lang/String;Z)Ljava/lang/String;
+	public static synthetic fun truncate$default (Ldev/deftu/textile/Text;ILjava/lang/String;ZILjava/lang/Object;)Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/discord/DiscordTextBuilder : dev/deftu/textile/AbstractTextBuilder {
+	public fun <init> ()V
+	public fun <init> (Ldev/deftu/textile/TextContent;)V
+	public fun <init> (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;)V
+	public synthetic fun <init> (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun bold ()Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun bold (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun bold (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun bold (Z)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public static synthetic fun bold$default (Ldev/deftu/textile/discord/DiscordTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun channel (J)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun channel (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun codeBlock (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun codeBlock (Ljava/lang/String;Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public static synthetic fun codeBlock$default (Ldev/deftu/textile/discord/DiscordTextBuilder;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public synthetic fun create (Ldev/deftu/textile/TextContent;Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun emoji (Ljava/lang/String;J)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun emoji (Ljava/lang/String;JZ)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun emoji (Ljava/lang/String;Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun emoji (Ljava/lang/String;Ljava/lang/String;Z)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public static synthetic fun emoji$default (Ldev/deftu/textile/discord/DiscordTextBuilder;Ljava/lang/String;JZILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public static synthetic fun emoji$default (Ldev/deftu/textile/discord/DiscordTextBuilder;Ljava/lang/String;Ljava/lang/String;ZILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun heading (ILjava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun heading (ILkotlin/jvm/functions/Function1;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun hyperlink (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun hyperlink (Ljava/lang/String;Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun inlineCode ()Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun inlineCode (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun inlineCode (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun inlineCode (Z)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public static synthetic fun inlineCode$default (Ldev/deftu/textile/discord/DiscordTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun italic ()Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun italic (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun italic (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun italic (Z)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public static synthetic fun italic$default (Ldev/deftu/textile/discord/DiscordTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun markup (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun quoteBlock ()Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun quoteBlock (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun quoteBlock (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun quoteBlock (Z)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public static synthetic fun quoteBlock$default (Ldev/deftu/textile/discord/DiscordTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun quoteLine ()Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun quoteLine (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun quoteLine (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun quoteLine (Z)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public static synthetic fun quoteLine$default (Ldev/deftu/textile/discord/DiscordTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun role (J)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun role (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public synthetic fun self ()Ldev/deftu/textile/AbstractTextBuilder;
+	public final fun slashCommand (Ljava/lang/String;J)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun slashCommand (Ljava/lang/String;Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun spoiler ()Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun spoiler (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun spoiler (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun spoiler (Z)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public static synthetic fun spoiler$default (Ldev/deftu/textile/discord/DiscordTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun strikethrough ()Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun strikethrough (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun strikethrough (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun strikethrough (Z)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public static synthetic fun strikethrough$default (Ldev/deftu/textile/discord/DiscordTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun subtext ()Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun subtext (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun subtext (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun subtext (Z)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public static synthetic fun subtext$default (Ldev/deftu/textile/discord/DiscordTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun timestamp (J)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun timestamp (JLdev/deftu/textile/discord/TimestampFormat;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public static synthetic fun timestamp$default (Ldev/deftu/textile/discord/DiscordTextBuilder;JLdev/deftu/textile/discord/TimestampFormat;ILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun underlined ()Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun underlined (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun underlined (Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun underlined (Z)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public static synthetic fun underlined$default (Ldev/deftu/textile/discord/DiscordTextBuilder;ZILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun url (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun user (J)Ldev/deftu/textile/discord/DiscordTextBuilder;
+	public final fun user (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextBuilder;
+}
+
+public final class dev/deftu/textile/discord/DiscordTextKt {
+	public static final fun escapeDiscord (Ljava/lang/String;)Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/discord/DiscordTextStyle : dev/deftu/textile/TextStyleBuilder {
+	public static final field Companion Ldev/deftu/textile/discord/DiscordTextStyle$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/Boolean;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Integer;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Integer;Ldev/deftu/textile/discord/CodeBlock;)V
+	public fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Integer;Ldev/deftu/textile/discord/CodeBlock;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Integer;Ldev/deftu/textile/discord/CodeBlock;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun bold ()Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun bold (Ljava/lang/Boolean;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public static synthetic fun bold$default (Ldev/deftu/textile/discord/DiscordTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public fun build ()Ldev/deftu/textile/TextStyle;
+	public final fun codeBlock ()Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun codeBlock (Ldev/deftu/textile/discord/CodeBlock;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun codeBlock (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun component1 ()Ljava/lang/Boolean;
+	public final fun component10 ()Ljava/lang/Integer;
+	public final fun component11 ()Ldev/deftu/textile/discord/CodeBlock;
+	public final fun component12 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/Boolean;
+	public final fun component3 ()Ljava/lang/Boolean;
+	public final fun component4 ()Ljava/lang/Boolean;
+	public final fun component5 ()Ljava/lang/Boolean;
+	public final fun component6 ()Ljava/lang/Boolean;
+	public final fun component7 ()Ljava/lang/Boolean;
+	public final fun component8 ()Ljava/lang/Boolean;
+	public final fun component9 ()Ljava/lang/Boolean;
+	public final fun copy (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Integer;Ldev/deftu/textile/discord/CodeBlock;Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public static synthetic fun copy$default (Ldev/deftu/textile/discord/DiscordTextStyle;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Integer;Ldev/deftu/textile/discord/CodeBlock;Ljava/lang/String;ILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public fun equals (Ljava/lang/Object;)Z
+	public static final fun from (Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun getCodeBlock ()Ldev/deftu/textile/discord/CodeBlock;
+	public final fun getHeading ()Ljava/lang/Integer;
+	public final fun getHyperlink ()Ljava/lang/String;
+	public fun hashCode ()I
+	public final fun heading (Ljava/lang/Integer;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun hyperlink (Ljava/lang/String;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun inlineCode ()Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun inlineCode (Ljava/lang/Boolean;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public static synthetic fun inlineCode$default (Ldev/deftu/textile/discord/DiscordTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun isBold ()Ljava/lang/Boolean;
+	public final fun isInlineCode ()Ljava/lang/Boolean;
+	public final fun isItalic ()Ljava/lang/Boolean;
+	public final fun isQuoteBlock ()Ljava/lang/Boolean;
+	public final fun isQuoteLine ()Ljava/lang/Boolean;
+	public final fun isSpoiler ()Ljava/lang/Boolean;
+	public final fun isStrikethrough ()Ljava/lang/Boolean;
+	public final fun isSubtext ()Ljava/lang/Boolean;
+	public final fun isUnderlined ()Ljava/lang/Boolean;
+	public final fun italic ()Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun italic (Ljava/lang/Boolean;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public static synthetic fun italic$default (Ldev/deftu/textile/discord/DiscordTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun quoteBlock ()Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun quoteBlock (Ljava/lang/Boolean;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public static synthetic fun quoteBlock$default (Ldev/deftu/textile/discord/DiscordTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun quoteLine ()Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun quoteLine (Ljava/lang/Boolean;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public static synthetic fun quoteLine$default (Ldev/deftu/textile/discord/DiscordTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun spoiler ()Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun spoiler (Ljava/lang/Boolean;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public static synthetic fun spoiler$default (Ldev/deftu/textile/discord/DiscordTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun strikethrough ()Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun strikethrough (Ljava/lang/Boolean;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public static synthetic fun strikethrough$default (Ldev/deftu/textile/discord/DiscordTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun subtext ()Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun subtext (Ljava/lang/Boolean;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public static synthetic fun subtext$default (Ldev/deftu/textile/discord/DiscordTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public fun toString ()Ljava/lang/String;
+	public final fun underlined ()Ldev/deftu/textile/discord/DiscordTextStyle;
+	public final fun underlined (Ljava/lang/Boolean;)Ldev/deftu/textile/discord/DiscordTextStyle;
+	public static synthetic fun underlined$default (Ldev/deftu/textile/discord/DiscordTextStyle;Ljava/lang/Boolean;ILjava/lang/Object;)Ldev/deftu/textile/discord/DiscordTextStyle;
+}
+
+public final class dev/deftu/textile/discord/DiscordTextStyle$Companion {
+	public final fun from (Ldev/deftu/textile/TextStyle;)Ldev/deftu/textile/discord/DiscordTextStyle;
+}
+
+public final class dev/deftu/textile/discord/DiscordTextStyleProperties {
+	public static final field BOLD_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field CODE_BLOCK_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field HEADING_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field HYPERLINK_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field INLINE_CODE_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field INSTANCE Ldev/deftu/textile/discord/DiscordTextStyleProperties;
+	public static final field ITALIC_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field MARKUP_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field NAMESPACE Ljava/lang/String;
+	public static final field QUOTE_BLOCK_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field QUOTE_LINE_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field SPOILER_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field STRIKETHROUGH_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field SUBTEXT_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final field UNDERLINED_KEY Ldev/deftu/textile/TextStyle$PropertyKey;
+	public static final fun bold ()Ldev/deftu/textile/TextStyle$Property;
+	public static final fun bold (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun bold$default (ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun codeBlock (Ldev/deftu/textile/discord/CodeBlock;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun heading (I)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun hyperlink (Ljava/lang/String;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun inlineCode ()Ldev/deftu/textile/TextStyle$Property;
+	public static final fun inlineCode (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun inlineCode$default (ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun italic ()Ldev/deftu/textile/TextStyle$Property;
+	public static final fun italic (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun italic$default (ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun quoteBlock ()Ldev/deftu/textile/TextStyle$Property;
+	public static final fun quoteBlock (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun quoteBlock$default (ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun quoteLine ()Ldev/deftu/textile/TextStyle$Property;
+	public static final fun quoteLine (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun quoteLine$default (ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun spoiler ()Ldev/deftu/textile/TextStyle$Property;
+	public static final fun spoiler (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun spoiler$default (ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun strikethrough ()Ldev/deftu/textile/TextStyle$Property;
+	public static final fun strikethrough (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun strikethrough$default (ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun subtext ()Ldev/deftu/textile/TextStyle$Property;
+	public static final fun subtext (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun subtext$default (ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+	public static final fun underlined ()Ldev/deftu/textile/TextStyle$Property;
+	public static final fun underlined (Z)Ldev/deftu/textile/TextStyle$Property;
+	public static synthetic fun underlined$default (ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+}
+
+public final class dev/deftu/textile/discord/TimestampFormat : java/lang/Enum {
+	public static final field LONG_DATE Ldev/deftu/textile/discord/TimestampFormat;
+	public static final field LONG_DATE_TIME Ldev/deftu/textile/discord/TimestampFormat;
+	public static final field LONG_TIME Ldev/deftu/textile/discord/TimestampFormat;
+	public static final field RELATIVE Ldev/deftu/textile/discord/TimestampFormat;
+	public static final field SHORT_DATE Ldev/deftu/textile/discord/TimestampFormat;
+	public static final field SHORT_DATE_TIME Ldev/deftu/textile/discord/TimestampFormat;
+	public static final field SHORT_TIME Ldev/deftu/textile/discord/TimestampFormat;
+	public final fun getCode ()C
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Ldev/deftu/textile/discord/TimestampFormat;
+	public static fun values ()[Ldev/deftu/textile/discord/TimestampFormat;
+}
+
