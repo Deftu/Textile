@@ -1,0 +1,16 @@
+public final class dev/deftu/textile/compose/minecraft/ConversionsKt {
+	public static final fun getLocalMCComposeMapping ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+	public static final fun rememberMCAnnotatedString (Ldev/deftu/textile/Text;Landroidx/compose/runtime/Composer;I)Landroidx/compose/ui/text/AnnotatedString;
+	public static final fun rememberMCAnnotatedString (Ldev/deftu/textile/Text;[Ljava/lang/Object;Landroidx/compose/runtime/Composer;I)Landroidx/compose/ui/text/AnnotatedString;
+	public static final fun toMCAnnotatedString (Ldev/deftu/textile/Text;Ldev/deftu/textile/StyleMapping;)Landroidx/compose/ui/text/AnnotatedString;
+	public static synthetic fun toMCAnnotatedString$default (Ldev/deftu/textile/Text;Ldev/deftu/textile/StyleMapping;ILjava/lang/Object;)Landroidx/compose/ui/text/AnnotatedString;
+}
+
+public final class dev/deftu/textile/compose/minecraft/MCComposeMapping {
+	public static final field $stable I
+	public static final field INSTANCE Ldev/deftu/textile/compose/minecraft/MCComposeMapping;
+	public final fun getDEFAULT ()Ldev/deftu/textile/StyleMapping;
+	public final fun invoke (Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)Ldev/deftu/textile/StyleMapping;
+	public static synthetic fun invoke$default (Ldev/deftu/textile/compose/minecraft/MCComposeMapping;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ldev/deftu/textile/StyleMapping;
+}
+
