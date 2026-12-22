@@ -8,11 +8,14 @@ everything in [Minecraft text](minecraft.md) works too.
 | Minecraft | Loaders | `<minecraft>-<loader>` |
 | --- | --- | --- |
 | 26.4.1 | Fabric, NeoForge | `26.4-fabric`, `26.4-neoforge` |
+| 26.4 | Fabric | `26.4-fabric` |
 | 26.3 | Fabric, NeoForge | `26.3-fabric`, `26.3-neoforge` |
 | 26.2 | Fabric, NeoForge | `26.2-fabric`, `26.2-neoforge` |
-| 26.1 | Fabric, NeoForge | `26.1-fabric`, `26.1-neoforge` |
+| 26.1.2 | Fabric, NeoForge | `26.1-fabric`, `26.1-neoforge` |
+| 26.1 and 26.1.1 | Fabric | `26.1-fabric` |
 | 1.21.11 | Fabric, NeoForge | `1.21.11-fabric`, `1.21.11-neoforge` |
-| 1.21 and 1.21.1 | Fabric, NeoForge | `1.21.1-fabric`, `1.21.1-neoforge` |
+| 1.21.1 | Fabric, NeoForge | `1.21.1-fabric`, `1.21.1-neoforge` |
+| 1.21 | Fabric | `1.21.1-fabric` |
 | 1.20.1 | Fabric, Forge | `1.20.1-fabric`, `1.20.1-forge` |
 | 1.8.9 | Ornithe | `1.8.9-ornithe` |
 
