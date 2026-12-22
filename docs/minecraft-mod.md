@@ -111,6 +111,69 @@ val holding = MCText {
 
 `hover` also accepts an entity.
 
+## Showing text in the game
+
+`MCAudience` is someone you can show text to. It has three functions:
+
+| Function | Where the text appears |
+| --- | --- |
+| `sendChat` | In the chat |
+| `sendActionBar` | Above the hotbar, for a few seconds |
+| `showTitle` | In the middle of the screen, with a subtitle if you add one |
+
+Code that takes an `MCAudience` works for one player, a group or a whole server:
+
+```kotlin
+fun announce(audience: MCAudience) {
+    audience.sendChat(MCText { +"The game starts in 5 minutes" })
+    audience.showTitle(MCTitle(MCText { +"Get ready" }, subtitle = MCText { +"5 minutes left" }, stay = 100))
+}
+```
+
+`MCTitle` also has `fadeIn` and `fadeOut`. All three times are in ticks, and there are 20 ticks in a second.
+
+### On the server
+
+Players don't need Textile to see these messages.
+
+```kotlin
+import dev.deftu.textile.minecraft.platform.asAudience
+
+announce(player.asAudience())
+announce(server.asAudience())
+announce(MCAudience.of(first.asAudience(), second.asAudience()))
+```
+
+`server.asAudience()` reaches everyone who is online at that moment. The server's console gets the chat messages too, but
+it can't show action bars or titles.
+
+From Java, use `VanillaAudiences.wrap(player)` and `VanillaAudiences.wrap(server)`.
+
+### On the client
+
+`ClientAudience` shows text to the player at this computer, and nobody else sees it. To change or remove a chat line
+later, use `ClientChat`:
+
+```kotlin
+import dev.deftu.textile.minecraft.platform.client.ClientChat
+
+val line = ClientChat.show(MCText { +"Uploading..." })
+line.replace(MCText { +"Uploaded" })
+line.remove()
+```
+
+`replace` keeps the line in its place. It does nothing once the line is gone, for example after the player clears the
+chat. A server can't change or remove a line it has sent, because Minecraft has no message for that.
+
+The package `dev.deftu.textile.minecraft.platform.client` only works on the client. Using it on a dedicated server
+crashes, so call it from your client code only.
+
+You can call all of these from any thread.
+
+### Limits on 1.8.9
+
+Titles and action bars only have the sixteen built-in colours there, like all text on 1.8.9.
+
 ## Changing text while the game draws it
 
 `FormattedTextRewriter` changes what the game is about to draw, for example to rename something everywhere on screen. Every

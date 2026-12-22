@@ -84,6 +84,24 @@ MinecraftPlatform.current = LanguageFile(translations)
 
 Text caches its translation until `language` changes, so set a new `LanguageFile` when you switch languages.
 
+## Showing text to players
+
+`MCAudience` is an interface for anything that can show chat messages, action bars and titles. The mod has
+[ready-made ones](minecraft-mod.md#showing-text-in-the-game) for players, servers and the client. Outside a mod, write your
+own:
+
+```kotlin
+class ConsoleAudience : MCAudience {
+    override fun sendChat(text: Text) = println(text.string)
+
+    override fun sendActionBar(text: Text) = Unit
+
+    override fun showTitle(title: MCTitle) = println(title.title.string)
+}
+```
+
+`MCAudience.of(first, second)` combines several into one.
+
 ## `§` codes
 
 `toLegacyString` writes text with `§` codes, and `MCText.parse` reads them:

@@ -18,6 +18,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - `resetEachRun` on `LegacyTextRenderer`, which ends every part with `§r`.
 - `FormattedTextRewriter`, which changes text as the game draws it and keeps the style of every character. Needs Minecraft 1.20.1 or newer.
 - `FormattedCharSequence.asTextile()` and `mapStyles`. Both need Minecraft 1.20.1 or newer.
+- `MCAudience`, which shows chat messages, action bars and titles to a player or a whole server with `asAudience()`, or on the client with `ClientAudience`.
+- `ClientChat`, which shows a chat line that you can change or remove later.
 - `StyleMapping`, which turns the styles of one target into those of another.
 - `textile-minecraft`, a library with Minecraft's colours, styles, translations and `§` codes that works without the game. The mod includes it.
 - `textile-compose`, a library that turns text into an `AnnotatedString` for Compose Multiplatform.

@@ -4,7 +4,10 @@ import dev.deftu.textile.Text
 import dev.deftu.textile.TextStyle
 import dev.deftu.textile.minecraft.ClickEvent
 import dev.deftu.textile.minecraft.HoverEvent
+import dev.deftu.textile.minecraft.MCAudience
 import net.minecraft.network.chat.Style
+import net.minecraft.server.MinecraftServer
+import net.minecraft.server.level.ServerPlayer
 import net.minecraft.network.chat.ClickEvent as VanillaClickEvent
 import net.minecraft.network.chat.Component as VanillaComponent
 import net.minecraft.network.chat.HoverEvent as VanillaHoverEvent
@@ -46,6 +49,16 @@ public fun VanillaClickEvent.asTextile(): ClickEvent {
 
 public fun VanillaHoverEvent.asTextile(): HoverEvent {
     return HoverEvents.wrap(this)
+}
+
+/** The player doesn't need Textile. */
+public fun ServerPlayer.asAudience(): MCAudience {
+    return VanillaAudiences.wrap(this)
+}
+
+/** Everyone who is online when something is sent. The server's console gets the chat messages too. */
+public fun MinecraftServer.asAudience(): MCAudience {
+    return VanillaAudiences.wrap(this)
 }
 
 //? if >=1.20 {
