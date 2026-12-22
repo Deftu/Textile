@@ -163,6 +163,20 @@ public final class dev/deftu/textile/minecraft/LegacyTextRenderer : dev/deftu/te
 public final class dev/deftu/textile/minecraft/LegacyTextRenderer$Companion {
 }
 
+public abstract interface class dev/deftu/textile/minecraft/MCAudience {
+	public static final field Companion Ldev/deftu/textile/minecraft/MCAudience$Companion;
+	public static fun of (Ljava/lang/Iterable;)Ldev/deftu/textile/minecraft/MCAudience;
+	public static fun of ([Ldev/deftu/textile/minecraft/MCAudience;)Ldev/deftu/textile/minecraft/MCAudience;
+	public abstract fun sendActionBar (Ldev/deftu/textile/Text;)V
+	public abstract fun sendChat (Ldev/deftu/textile/Text;)V
+	public abstract fun showTitle (Ldev/deftu/textile/minecraft/MCTitle;)V
+}
+
+public final class dev/deftu/textile/minecraft/MCAudience$Companion {
+	public final fun of (Ljava/lang/Iterable;)Ldev/deftu/textile/minecraft/MCAudience;
+	public final fun of ([Ldev/deftu/textile/minecraft/MCAudience;)Ldev/deftu/textile/minecraft/MCAudience;
+}
+
 public final class dev/deftu/textile/minecraft/MCText {
 	public static final field INSTANCE Ldev/deftu/textile/minecraft/MCText;
 	public static final fun empty ()Ldev/deftu/textile/MutableText;
@@ -362,6 +376,37 @@ public final class dev/deftu/textile/minecraft/MCTextStyleProperties {
 	public static final fun underlined ()Ldev/deftu/textile/TextStyle$Property;
 	public static final fun underlined (Z)Ldev/deftu/textile/TextStyle$Property;
 	public static synthetic fun underlined$default (ZILjava/lang/Object;)Ldev/deftu/textile/TextStyle$Property;
+}
+
+public final class dev/deftu/textile/minecraft/MCTitle {
+	public static final field Companion Ldev/deftu/textile/minecraft/MCTitle$Companion;
+	public static final field DEFAULT_FADE_IN I
+	public static final field DEFAULT_FADE_OUT I
+	public static final field DEFAULT_STAY I
+	public fun <init> (Ldev/deftu/textile/Text;)V
+	public fun <init> (Ldev/deftu/textile/Text;Ldev/deftu/textile/Text;)V
+	public fun <init> (Ldev/deftu/textile/Text;Ldev/deftu/textile/Text;I)V
+	public fun <init> (Ldev/deftu/textile/Text;Ldev/deftu/textile/Text;II)V
+	public fun <init> (Ldev/deftu/textile/Text;Ldev/deftu/textile/Text;III)V
+	public synthetic fun <init> (Ldev/deftu/textile/Text;Ldev/deftu/textile/Text;IIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ldev/deftu/textile/Text;
+	public final fun component2 ()Ldev/deftu/textile/Text;
+	public final fun component3 ()I
+	public final fun component4 ()I
+	public final fun component5 ()I
+	public final fun copy (Ldev/deftu/textile/Text;Ldev/deftu/textile/Text;III)Ldev/deftu/textile/minecraft/MCTitle;
+	public static synthetic fun copy$default (Ldev/deftu/textile/minecraft/MCTitle;Ldev/deftu/textile/Text;Ldev/deftu/textile/Text;IIIILjava/lang/Object;)Ldev/deftu/textile/minecraft/MCTitle;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFadeIn ()I
+	public final fun getFadeOut ()I
+	public final fun getStay ()I
+	public final fun getSubtitle ()Ldev/deftu/textile/Text;
+	public final fun getTitle ()Ldev/deftu/textile/Text;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class dev/deftu/textile/minecraft/MCTitle$Companion {
 }
 
 public abstract interface class dev/deftu/textile/minecraft/MinecraftPlatform {
