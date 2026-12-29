@@ -1,4 +1,5 @@
 import org.jetbrains.kotlin.gradle.plugin.KotlinPlatformType
+import org.polyfrost.gradle.features.loader.GenerateModsToml
 
 plugins {
     id("org.polyfrost.mod")
@@ -18,6 +19,9 @@ polyfrost {
 }
 
 kotlin.explicitApi()
+
+// The Polyfrost plugin asks for the loader the mod is compiled with, which would lock out everyone on an older one.
+tasks.withType<GenerateModsToml>().configureEach { loaderVersion = polyfrost.prop("mod.min_loader") }
 
 dependencies {
     val bundle = if (configurations.findByName("jarJar") != null) "jarJar" else "include"
