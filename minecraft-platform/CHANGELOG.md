@@ -4,6 +4,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Works with older versions of Forge and NeoForge, such as Forge 47.1.3 and NeoForge 21.1.80. On NeoForge, Minecraft 26.1, 26.1.1 and 26.4 now work too.
+
 ## [1.0.0-rc.1] - 2026-12-22
 
 ### Added
